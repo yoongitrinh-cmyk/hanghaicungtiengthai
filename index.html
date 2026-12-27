@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tiếng Thái cùng Voi Con</title>
+<meta name="claude:search" content="Trang tự học tiếng Thái cho người Việt mới bắt đầu, từ con số 0. Có 40 bài trong 8 tuần, bảng 44 phụ âm và nguyên âm, từ điển có âm thanh, phần luyện nói bằng micro chấm phát âm và thanh điệu theo phần trăm, phần tập viết chữ Thái bằng Apple Pencil hoặc ngón tay có chấm điểm, trò chơi luyện tập và đề thi hàng tuần đủ nghe nói đọc viết, chấm bằng 3 ngôi sao như trong game. Màu pastel, chú voi con dẫn đường. Kiểu ứng dụng học ngoại ngữ, giống Duolingo.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Noto+Sans+Thai+Looped:wght@500;700&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar">
+    <a class="logo" href="#nha" aria-label="Về trang chủ"><span id="logo"></span><b>Voi Con</b></a>
+    <div class="find">
+      <input id="find" type="search" placeholder="Tìm từ, bài học…" autocomplete="off" aria-label="Tìm từ vựng, chữ cái, bài học">
+      <div id="found" hidden></div>
+    </div>
+    <a class="chip" href="#thanh-tich" id="streak" title="Số ngày học liên tiếp"></a>
+    <a class="chip" href="#thanh-tich" id="stars" title="Tổng số sao"></a>
+    <button class="ico" id="mute" aria-label="Bật hoặc tắt hiệu ứng âm thanh"></button>
+  </div>
+  <nav id="nav" aria-label="Menu chính"></nav>
+</header>
+<main id="app"><p class="wait">Voi Con đang chuẩn bị bài học…</p></main>
+<footer id="foot"></footer>
+<div id="ov" hidden role="dialog" aria-modal="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="data.js"></script>
+<script src="pics.js"></script>
+<script src="audio/index.js"></script>
+<script src="art.js"></script>
+<script src="viet/net.js"></script>
+<script src="viet/tu.js"></script>
+<script src="viet/cham.js"></script>
+<script src="viet/man.js"></script>
+<script src="noi/am.js"></script>
+<script src="noi/feat.js"></script>
+<script src="noi/net.js"></script>
+<script src="noi/cham.js"></script>
+<script src="noi/moc.js"></script>
+<script src="noi/thu.js"></script>
+<script src="noi/man.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
