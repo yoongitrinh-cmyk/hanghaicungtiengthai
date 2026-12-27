@@ -64,15 +64,15 @@ const VOWELS = rows(`
 โ◌|โอ|ôô|d|ô kéo dài, viết trước phụ âm|โต|tôô|to lớn
 ◌อ|ออ|oo|d|o kéo dài (o trong "to")|พอ|phoo|đủ
 เ◌อ|เออ|ơơ|d|ơ kéo dài, ôm hai bên phụ âm|เจอ|chơơ|gặp
-◌ะ|อะ|a|n|a ngắn, dứt nhanh|จะ|chà|sẽ
-◌ิ|อิ|i|n|i ngắn|คิด|khít|nghĩ
-◌ึ|อึ|ư|n|ư ngắn|ลึก|lứk|sâu
-◌ุ|อุ|u|n|u ngắn, viết dưới phụ âm|ดุ|đù|dữ
-เ◌ะ|เอะ|ê|n|ê ngắn|เตะ|tề|đá chân
-แ◌ะ|แอะ|e|n|e ngắn|แกะ|kè|con cừu
-โ◌ะ|โอะ|ô|n|ô ngắn; có phụ âm cuối thì biến mất|โต๊ะ|tố|cái bàn
-เ◌าะ|เอาะ|o|n|o ngắn|เกาะ|kò|hòn đảo
-เ◌อะ|เออะ|ơ|n|ơ ngắn|เยอะ|yớ|nhiều
+◌ะ|อะ|à|n|a ngắn, dứt nhanh|จะ|chà|sẽ
+◌ิ|อิ|ì|n|i ngắn|คิด|khít|nghĩ
+◌ึ|อึ|ừ|n|ư ngắn|ลึก|lứk|sâu
+◌ุ|อุ|ù|n|u ngắn, viết dưới phụ âm|ดุ|đù|dữ
+เ◌ะ|เอะ|ề|n|ê ngắn|เตะ|tề|đá chân
+แ◌ะ|แอะ|è|n|e ngắn|แกะ|kè|con cừu
+โ◌ะ|โอะ|ồ|n|ô ngắn; có phụ âm cuối thì biến mất|โต๊ะ|tố|cái bàn
+เ◌าะ|เอาะ|ò|n|o ngắn|เกาะ|kò|hòn đảo
+เ◌อะ|เออะ|ờ|n|ơ ngắn|เยอะ|yớ|nhiều
 เ◌ีย|เอีย|ia|g|giống "ia" trong "bia"|เมีย|mia|vợ
 เ◌ือ|เอือ|ưa|g|giống "ưa" trong "mưa"|เสือ|sửa|con hổ
 ◌ัว|อัว|ua|g|giống "ua" trong "mua"|บัว|bua|hoa sen
@@ -132,7 +132,8 @@ Trong phiên âm của trang này, “mảa” (dấu hỏi) là thanh gì?|Than
 L(1, 'cau', 'Chào hỏi lịch sự', 'การทักทาย', 'Chào, cảm ơn, xin lỗi đúng phép lịch sự của người Thái', {
   intro: [
     'Người Thái luôn thêm một từ lịch sự ở cuối câu, giống chữ “ạ”. <b>Nam nói ครับ</b> (khráp). <b>Nữ nói ค่ะ</b> (khạ) khi kể, trả lời và <b>คะ</b> (khá) khi hỏi.',
-    'สวัสดี dùng cho cả “xin chào” và “tạm biệt”, vào mọi giờ trong ngày. Khi chào, chắp hai tay trước ngực và hơi cúi đầu. Cử chỉ này gọi là <b>wai</b> (ไหว้).'],
+    'สวัสดี dùng cho cả “xin chào” và “tạm biệt”, vào mọi giờ trong ngày. Khi chào, chắp hai tay trước ngực và hơi cúi đầu. Cử chỉ này gọi là <b>wai</b> (ไหว้).',
+    'Hai chỗ nghe sẽ khác phiên âm khi nói nhanh: <b>ไหม</b> hay thành thanh cao, nghe như “mái”, và <b>ครับ</b> hay rụng chữ r, nghe như “kháp”. Bạn đọc rõ theo phiên âm vẫn đúng.'],
   items: `
 สวัสดี|sà-wàt-đii|xin chào|waving-hand
 ครับ|khráp|ạ (nam nói)|man
@@ -446,7 +447,7 @@ L(3, 'tu', 'Đồ uống và vị', 'เครื่องดื่มและ�
   items: `
 น้ำ|náam|nước|droplet
 น้ำเปล่า|náam-plàao|nước lọc|cup-with-straw
-น้ำแข็ง|náam-khẻng|nước đá|ice
+น้ำแข็ง|nám-khẻng|nước đá|ice
 ชาเย็น|chhaa-yên|trà sữa Thái|bubble-tea
 กาแฟ|kaa-fee|cà phê|hot-beverage
 นม|nôm|sữa|glass-of-milk
@@ -485,7 +486,7 @@ L(3, 'cau', 'Gọi món ở quán', 'สั่งอาหาร', 'Tự tin g�
 หน่อย|nòi|một chút (cho câu mềm)|pinching-hand`,
   sents: `
 ขอ/ชาเย็น/หนึ่ง/แก้ว/ครับ|khỏo chhaa-yên nừng kẹeo khráp|Cho tôi một ly trà sữa Thái ạ. (nam nói)
-ไม่/ใส่/น้ำแข็ง/ค่ะ|mạy sày náam-khẻng khạ|Không bỏ đá ạ. (nữ nói)
+ไม่/ใส่/น้ำแข็ง/ค่ะ|mạy sày nám-khẻng khạ|Không bỏ đá ạ. (nữ nói)
 ขอ/เมนู/หน่อย/ครับ|khỏo mêê-nuu nòi khráp|Cho tôi xin thực đơn ạ. (nam nói)`,
   dialog: `
 Quán|สวัสดีค่ะ รับอะไรดีคะ|sà-wàt-đii khạ, ráp à-ray đii khá|Xin chào, bạn dùng gì ạ?
@@ -685,7 +686,7 @@ L(5, 'chu', 'Quy tắc thanh: cao và thấp', 'วรรณยุกต์ (๒
 ข้าง|khạang|bên cạnh|
 ถ้า|thạa|nếu|
 ผ้า|phạa|vải|thread
-ห้อง|họong|căn phòng|door
+ห้อง|họng|căn phòng|door
 สั่ง|sàng|gọi món, ra lệnh|
 สี่|sìi|số 4|t:4
 ค่า|khạa|phí, giá trị|
@@ -916,7 +917,7 @@ L(6, 'cau', 'Các từ để hỏi', 'คำถาม', 'Ai, gì, đâu, khi nà
 หรือ|rửư|hay, hoặc|balance-scale
 เพราะ|phró|bởi vì|light-bulb`,
   sents: `
-ห้องน้ำ/อยู่/ที่ไหน/ครับ|họong-náam yùu thịi-nảy khráp|Nhà vệ sinh ở đâu ạ? (nam hỏi)
+ห้องน้ำ/อยู่/ที่ไหน/ครับ|họng-náam yùu thịi-nảy khráp|Nhà vệ sinh ở đâu ạ? (nam hỏi)
 ทำไม/คุณ/เรียน/ภาษาไทย~คุณ/เรียน/ภาษาไทย/ทำไม|tham-may khun rian phaa-sảa-thay|Tại sao bạn học tiếng Thái?
 เขา/เป็น/ใคร|khảu pên khray|Anh ấy là ai?
 คุณ/จะ/ไป/เมื่อไหร่|khun chà pay mựa-rày|Khi nào bạn sẽ đi?`,
@@ -949,7 +950,7 @@ L(7, 'tu', 'Phương tiện và địa điểm', 'การเดินทาง
 โรงแรม|rôông-reem|khách sạn|hotel
 โรงพยาบาล|rôông-phá-yaa-baan|bệnh viện|hospital
 ร้านอาหาร|ráan-aa-hảan|nhà hàng|fork-and-knife-with-plate
-ห้องน้ำ|họong-náam|nhà vệ sinh|toilet
+ห้องน้ำ|họng-náam|nhà vệ sinh|toilet
 ธนาคาร|thá-naa-khaan|ngân hàng|bank
 ตลาด|tà-làat|chợ|department-store
 บ้าน|bạan|nhà|house-with-garden`,

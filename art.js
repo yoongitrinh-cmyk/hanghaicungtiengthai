@@ -68,6 +68,8 @@ const ICON = {
   thi: svg('<path d="M8 4h13l5 5v17a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#FFDCC2"/><path d="M11 17l3.500 3.500L21 13"/>'),
   cup: svg('<path d="M10 5h12v8a6 6 0 0 1-12 0z" fill="#FFE59A"/><path d="M10 7H5c0 5 2 7 5 7M22 7h5c0 5-2 7-5 7M16 19v5M11 27h10"/>'),
   noi: svg('<path d="M5 8a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3h-9l-6 5v-5H8a3 3 0 0 1-3-3z" fill="#FFD3DF"/><path d="M11 12v4M16 10v8M21 12v4"/>'),
+  nghe: svg('<path d="M6 19v-3a10 10 0 0 1 20 0v3"/><rect x="4" y="17" width="7" height="10" rx="3.500" fill="#CBE6FA"/><rect x="21" y="17" width="7" height="10" rx="3.500" fill="#CBE6FA"/>'),
+  doc: svg('<path d="M16 11c-3-2-6.500-2.500-10-2v16c3.500-.5 7 0 10 2 3-2 6.500-2.500 10-2V9c-3.500-.5-7 0-10 2z" fill="#E6D9F7"/><path d="M16 11v16M9.500 14l3 .6M9.500 18l3 .6M22.500 14l-3 .6M22.500 18l-3 .6"/>'),
   mic: svg('<rect x="11.500" y="4" width="9" height="15" rx="4.500" fill="#FFE59A"/><path d="M7 15a9 9 0 0 0 18 0M16 24v4M11.500 28h9"/>'),
   loa: svg('<path d="M5 12v8h5l7 6V6l-7 6z" fill="currentColor"/><path d="M21 12c2 2 2 6 0 8M25 8c4 4 4 12 0 16"/>'),
   cham: svg('<path d="M5 20c0-7 4-11 9-11s8 3 8 7-3 6-6 6-4-2-4-4 1.500-3 3-3"/><path d="M3 25h23c2 0 3-1.500 3-4v-5M26 16l3 0M29 16v-4"/>'),
