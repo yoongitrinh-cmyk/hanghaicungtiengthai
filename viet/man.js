@@ -7,7 +7,10 @@ const MK = /[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/, dot = c => MK.test(c) ? '◌' +
 
 /* ───── những thứ để viết ───── */
 const SO = [...'๐๑๒๓๔๕๖๗๘๙'], CC = LETTERS.map(l => l.ch);
-const item = k => { const l = LETTERS.find(x => x.ch === k); if (l) return {k, kind: 'chu', say: l.say, pa: l.pa, vi: l.vi, pic: l.pic, show: k, G: [{ch: k, s: N[k].s, c: N[k].c || []}]};
+/* 4 dấu thanh, viết trên chữ อ như nguyên âm; vị trí dấu lấy theo อ่าน, อ้วน (dấu đặt ở mép phải chữ) */
+const DAU = {'อ่': ['ไม้เอก', 'máai ềêk', 'dấu thanh số 1'], 'อ้': ['ไม้โท', 'máai thôô', 'dấu thanh số 2'], 'อ๊': ['ไม้ตรี', 'máai trii', 'dấu thanh số 3'], 'อ๋': ['ไม้จัตวา', 'máai chàt-tà-waa', 'dấu thanh số 4']};
+const item = k => { if (DAU[k]) return {k, kind: 'ng', say: DAU[k][0], pa: DAU[k][1], vi: DAU[k][2] + ', viết trên chữ อ', pic: '', show: '◌' + k[1], G: C.place(N, U[k])};
+   const l = LETTERS.find(x => x.ch === k); if (l) return {k, kind: 'chu', say: l.say, pa: l.pa, vi: l.vi, pic: l.pic, show: k, G: [{ch: k, s: N[k].s, c: N[k].c || []}]};
   const n = SO.indexOf(k); if (n >= 0) { const w = les(6).items[n]; return {k, kind: 'so', say: w.th, pa: w.pa, vi: 'số ' + n, show: k, G: [{ch: k, s: N[k].s, c: N[k].c || []}]}; }
   const v = VOWELS.find(x => x.say === k), w = WMAP[k]; if (!U[k] || !v && !w) return null; return {k, kind: v ? 'ng' : 'tu', say: k, pa: v ? v.pa : w.pa, vi: v ? 'nguyên âm, viết cùng chữ อ' : w.vi, pic: v ? '' : w.pic, show: v ? v.f : k, G: C.place(N, U[k])}; };
 const can = th => !!U[th] && th.length <= 8, wordsOf = l => l.items.map(i => i.th).filter(can);
@@ -19,7 +22,7 @@ const keep = (k, mode, p) => { const o = [...pt(k)]; o[mode === 'to' ? 0 : 1] = 
 /* ───── chấm ───── */
 const pool = k => CC.includes(k) ? CC : SO.includes(k) ? SO : null;
 const grade = (it, ink, mode) => { if (it.G.length === 1) { const g = it.G[0], r = C.one(g, ink, mode); if (r.none) return {pct: 0, none: 1, K: []}; if (mode !== 'to' && pool(it.k) && r.shape > 40) { const v = C.rival(it.k, Object.fromEntries(pool(it.k).map(c => [c, N[c]])), ink, r.pre); if (v && v.hon > 3) r.like = v.ch; } const pct = C.total(r); return {pct, r, L: [{ch: g.ch, pct, r}], m: r.m, K: notes([{ch: g.ch, pct, r}], pct)}; }
-  const w = C.word(it.G, ink, mode, N); return w.none ? {...w, K: []} : {...w, K: notes(w.L, w.pct, it)}; };
+  const w = C.word(it.G, ink, mode, N); if (DAU[it.k] && w.L?.length > 1 && w.L[1].pct < 72) w.pct = Math.min(w.pct, 74); /* bài tập dấu thanh: dấu phải đúng, không lấy điểm chữ อ bù */ return w.none ? {...w, K: []} : {...w, K: notes(w.L, w.pct, it)}; };
 const where = (it, at) => { const b = C.box(C.cat(it.s)), x = (at[0] - b[0]) / Math.max(1, b[2] - b[0]), y = (at[1] - b[1]) / Math.max(1, b[3] - b[1]); return `${y < .36 ? 'phía trên' : y > .64 ? 'phía dưới' : 'ở giữa'}${x < .36 ? ' bên trái' : x > .64 ? ' bên phải' : ''}`; };
 const q = c => `<b lang="th">${esc(dot(c))}</b>`;
 /* nhận xét: nói lỗi nặng nhất trước, tối đa 3 ý */
@@ -134,16 +137,17 @@ const settle = () => { exam?.flush(); };
 const review = (q, a) => { const it = item(q.vt); if (!a?.s) return '<br>Bạn bỏ trống câu này.'; const r = C.one({s: it.G.flatMap(g => g.s), c: []}, a.s, 'mau', {fast: 1}); return `<span class="vrv">${thumb(it, r.JS || [])}<span>Bạn viết đạt <b>${a.p}%</b><br><small>Nét hồng là mẫu, nét đậm là bài của bạn.</small></span></span>`; };
 
 /* ═════════ TRANG TẬP VIẾT ═════════ */
-let wl = 0; const todo = () => { const o = [...LESSONS.filter(l => l.letters).flatMap(l => [...l.letters]), ...CC]; return [...new Set(o)].filter(k => !ok(k)); };
+/* chữ ít gặp để cuối: học viết chữ thông dụng trước */
+const HIEM = 'ฃฅฆฌญฎฏฐฑฒณธภศษฬ'; let wl = 0; const todo = () => { const o = [...LESSONS.filter(l => l.letters).flatMap(l => [...l.letters]), ...CC].filter(k => !HIEM.includes(k)); return [...new Set([...o, ...'ธภณศญษฐฎฏฆฌฑฒฬฃฅ'])].filter(k => !ok(k)); };
 const cell = (k, tx) => { const p = pt(k), b = p[1] || 0; return `<button class="${ok(k) ? 'g' : p[0] || b ? 'y' : ''}" data-viet="${esc(k)}"><b lang="th">${tx || k}</b>${ok(k) ? `<small>${b}%</small>` : p[0] || b ? `<small>${b ? b + '%' : 'đã tô'}</small>` : ''}</button>`; };
-const five = (a, n = 5) => { const t = a.filter(k => !ok(k)); return (t.length ? t : X.shuf(a)).slice(0, n); };
+const five = (a, n = 5) => { const t = a.filter(k => !ok(k)).sort((x, y) => HIEM.includes(x) - HIEM.includes(y)); return (t.length ? t : X.shuf(a)).slice(0, n); };
 const page = () => { const c = count(), t = todo(), nx = t.slice(0, 5), now = wl || (LESSONS.find(l => !S().les[l.id]?.n) || LESSONS[1]).id, W = wordsOf(les(now)), CN = {m: 'trung', h: 'cao', l: 'thấp'}, cl = {m: ['#CDEFE0', '#8FD0AE'], h: ['#FFD3DF', '#F4A3BB'], l: ['#CBE6FA', '#8CC1E8']};
   const block = (h, sub, keys, col, tx, big) => `<div class="vk ${big ? 'to' : ''}" style="--c:${col[0]};--d:${col[1]}"><div class="row sp"><div><h3>${h}</h3><small>${sub}</small></div><button class="pill" data-viet="${esc(five(keys).join('|'))}">Viết ${Math.min(5, keys.length)} chữ</button></div><div class="vo">${keys.map((k, i) => cell(k, tx?.[i])).join('')}</div></div>`;
   return `<div class="wrap band"><h1>Tập viết chữ Thái</h1><p style="margin-top:8px">Viết bằng <b>Apple Pencil</b>, bút cảm ứng, ngón tay hay chuột đều được. Voi Con chấm từng chữ theo phần trăm, <b>từ 80% là đạt và nhận đủ 3 sao</b>.</p>
   <section class="final" style="background:var(--butter)">${pic('writing-hand')}<div><h2>${nx.length ? `Viết tiếp: <span lang="th">${nx.join(' ')}</span>` : 'Bạn đã thuộc cả 44 chữ!'}</h2><p>Đã thuộc <b>${c[0]}/44</b> phụ âm${c[2] ? ` và <b>${c[2]}</b> chữ, từ khác` : ''}.</p></div><button class="btn" data-viet="${esc((nx.length ? nx : five(CC)).join('|'))}">Viết ngay</button></section>
   <div class="how vhw">${[['eyes', 'Xem nét chạy', 'Nhớ chỗ đặt bút: hầu hết chữ Thái bắt đầu từ đầu tròn.'], ['writing-hand', 'Tô theo mẫu', 'Đi theo mũi tên trên chữ mờ. Đạt 80% thì sang bước sau.'], ['star-struck', 'Tự viết', 'Chữ mờ biến mất. Tự viết đạt 80% là bạn đã thuộc chữ.']].map(([i, h, p], n) => `<div>${pic(i) || `<span class="vn1">${n + 1}</span>`}<h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
   <section class="sec"><h2>44 phụ âm</h2><div class="vg">${[...'mhl'].map(g => { const a = LETTERS.filter(l => l.cls === g).map(l => l.ch); return block('Lớp ' + CN[g], `đã thuộc ${a.filter(ok).length}/${a.length}`, a, cl[g]); }).join('')}</div></section>
-  <section class="sec"><h2>Nguyên âm và chữ số</h2><div class="vg">${block('Nguyên âm', 'viết cùng chữ อ để đúng vị trí', VOWELS.map(v => v.say), ['#E6D9F7', '#B99FE0'], VOWELS.map(v => v.say))}${block('Chữ số Thái', 'từ 0 đến 9', SO, ['#FFE7B0', '#F2C35E'])}</div></section>
+  <section class="sec"><h2>Nguyên âm, dấu thanh, chữ số</h2><div class="vg">${block('Nguyên âm', 'viết cùng chữ อ để đúng vị trí', VOWELS.map(v => v.say), ['#E6D9F7', '#B99FE0'], VOWELS.map(v => v.say))}${block('4 dấu thanh', 'viết trên chữ อ', Object.keys(DAU), ['#FFD6E4', '#F59CBC'], Object.keys(DAU))}${block('Chữ số Thái', 'từ 0 đến 9', SO, ['#FFE7B0', '#F2C35E'])}</div></section>
   <section class="sec"><div class="row sp"><h2>Viết từ trong bài</h2><select id="vwl" aria-label="Chọn bài">${LESSONS.map(l => `<option value="${l.id}" ${l.id === now ? 'selected' : ''}>Bài ${l.id}. ${l.t}</option>`).join('')}</select></div><div class="vg" style="margin-top:14px">${block(`${W.length} từ`, `đã viết đạt ${W.filter(ok).length}/${W.length}`, W, ['#FFDCC2', '#F5AF80'], null, 1)}</div></section>
   <section class="sec tip">${pic('light-bulb')}<p><b>Dùng iPad:</b> xoay ngang máy để bảng viết to nhất. Khi bạn chạm bút lần đầu, trang tự chuyển sang chỉ nhận bút, tì tay lên màn hình thoải mái. Nếu nét bị đứt hoặc mất, vào Cài đặt, mục Apple Pencil, tắt <b>Scribble</b>.</p></section></div>`; };
 document.addEventListener('change', e => { if (e.target.id === 'vwl') { wl = +e.target.value; X.route(true); } });

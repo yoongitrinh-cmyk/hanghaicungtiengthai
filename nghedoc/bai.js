@@ -320,7 +320,7 @@ const VAN = [
 เจอ|จ|เอ
 ตัว|ต|ัว
 บัว|บ|ัว`),
-  V('Phụ âm lớp thấp', 'มา งู ชา', ['24 phụ âm <b>lớp thấp</b> (ค ง ช น ม ย ร ล ว…) khi ghép với nguyên âm dài hoặc ay, au, am cũng ra <b>thanh ngang</b>, y như lớp trung.', 'Vậy tới giờ bạn chỉ cần nhận mặt chữ và ghép. Thanh sẽ tự đúng.'], `
+  V('Phụ âm lớp thấp', 'มา งู ชา', ['24 phụ âm <b>lớp thấp</b> (ค ง ช น ม ย ร ล ว…) khi ghép với nguyên âm dài hoặc ay, au, am cũng ra <b>thanh ngang</b>, y như lớp trung. Ba vần ay, au, am tuy ngắn nhưng vẫn tính là <b>tiếng sống</b>.', 'Vậy tới giờ bạn chỉ cần nhận mặt chữ và ghép. Thanh sẽ tự đúng.'], `
 มา|ม|า
 งู|ง|ู
 ยา|ย|า
@@ -333,7 +333,7 @@ const VAN = [
 เมีย|ม|เีย
 เรือ|ร|เือ
 พอ|พ|อ`),
-  V('Phụ âm lớp cao', 'ขา đọc vút lên', ['11 phụ âm <b>lớp cao</b> (ข ฉ ฐ ถ ผ ฝ ศ ษ ส ห ฃ) là nhóm đặc biệt: không có dấu gì mà vẫn đọc <b>thanh lên</b>.', 'So sánh: คา (lớp thấp) đọc “khaa”, còn ขา (lớp cao) đọc “khảa”. Cùng âm “kh” mà khác lớp là khác thanh. Đó là lí do tiếng Thái có nhiều chữ cùng một âm.'], `
+  V('Phụ âm lớp cao', 'ขา đọc vút lên', ['11 phụ âm <b>lớp cao</b> (ข ฉ ฐ ถ ผ ฝ ศ ษ ส ห ฃ) là nhóm đặc biệt: không có dấu gì mà vẫn đọc <b>thanh lên</b>. (Luật này cho tiếng kết thúc bằng nguyên âm dài, ay, au, am hoặc âm mềm. Tiếng kết thúc tắc thì khác, bài 6 sẽ học.)', 'So sánh: คา (lớp thấp) đọc “khaa”, còn ขา (lớp cao) đọc “khảa”. Cùng âm “kh” mà khác lớp là khác thanh. Đó là lí do tiếng Thái có nhiều chữ cùng một âm.'], `
 ขา|ข|า
 ผี|ผ|ี
 หู|ห|ู

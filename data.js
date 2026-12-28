@@ -77,7 +77,7 @@ const VOWELS = rows(`
 เ◌ือ|เอือ|ưa|g|giống "ưa" trong "mưa"|เสือ|sửa|con hổ
 ◌ัว|อัว|ua|g|giống "ua" trong "mua"|บัว|bua|hoa sen
 ไ◌|ไอ|ay|g|giống "ay" trong "tay"|ไฟ|fay|lửa
-ใ◌|ใอ|ay|g|đọc y hệt ไ, chỉ dùng trong 20 từ|ใจ|chay|trái tim
+ใ◌|ใอ|ay|g|đọc y hệt ไ, chỉ dùng trong 20 từ (xem bài 16)|ใจ|chay|trái tim
 เ◌า|เอา|au|g|giống "au" trong "rau"|เรา|rau|chúng ta
 ◌ำ|อำ|am|g|giống "am" ngắn|ดำ|đam|màu đen
 `).map(r => ({f: r[0], say: r[1], pa: r[2], g: r[3], tip: r[4], ex: r[5], exPa: r[6], exVi: r[7]}));
@@ -94,6 +94,21 @@ const WEEKS = [
 ];
 
 /* k: chu (chữ viết) | tu (từ vựng) | cau (giao tiếp, ngữ pháp) */
+/* bảng dùng lại ở bài 16, 17, 22 và trang Chữ cái. Từ có data-say bấm vào là nghe */
+const AI20 = `<h3>20 từ viết bằng ใ</h3><p class="mut">Mười hai từ đầu gặp hằng ngày, học trước. Tám từ sau chỉ cần biết mặt. Bấm vào từ để nghe.</p><div class="ai20"><button data-say="ใน"><b lang="th">ใน</b><span class="pa">nay</span><small>trong</small></button><button data-say="ใจ"><b lang="th">ใจ</b><span class="pa">chay</span><small>trái tim, lòng</small></button><button data-say="ให้"><b lang="th">ให้</b><span class="pa">hạy</span><small>cho</small></button><button data-say="ใช้"><b lang="th">ใช้</b><span class="pa">chháy</span><small>dùng</small></button><button data-say="ใช่"><b lang="th">ใช่</b><span class="pa">chhạy</span><small>đúng, phải</small></button><button data-say="ใคร"><b lang="th">ใคร</b><span class="pa">khray</span><small>ai</small></button><button data-say="ใหม่"><b lang="th">ใหม่</b><span class="pa">mày</span><small>mới</small></button><button data-say="ใหญ่"><b lang="th">ใหญ่</b><span class="pa">yày</span><small>to</small></button><button data-say="ใกล้"><b lang="th">ใกล้</b><span class="pa">klạy</span><small>gần</small></button><button data-say="ใต้"><b lang="th">ใต้</b><span class="pa">tạai</span><small>dưới; phía nam</small></button><button data-say="ใบ"><b lang="th">ใบ</b><span class="pa">bay</span><small>chiếc lá; tờ</small></button><button data-say="ใส่"><b lang="th">ใส่</b><span class="pa">sày</span><small>mặc, bỏ vào</small></button><button data-say="ใส"><b lang="th">ใส</b><span class="pa">sảy</span><small>trong veo</small></button><button data-say="ใด"><b lang="th">ใด</b><span class="pa">đay</span><small>nào (văn viết)</small></button><button data-say="ใฝ่"><b lang="th">ใฝ่</b><span class="pa">fày</span><small>khao khát</small></button><button data-say="ใคร่"><b lang="th">ใคร่</b><span class="pa">khrạy</span><small>muốn (văn viết)</small></button><button data-say="ใย"><b lang="th">ใย</b><span class="pa">yay</span><small>tơ, sợi</small></button><button data-say="ใบ้"><b lang="th">ใบ้</b><span class="pa">bạy</span><small>câm</small></button><button data-say="หลงใหล"><b lang="th">หลงใหล</b><span class="pa">lổng-lảy</span><small>say mê</small></button><button data-say="สะใภ้"><b lang="th">สะใภ้</b><span class="pa">sà-pháy</span><small>con dâu, chị em dâu</small></button></div>`;
+const DOIDANG = `<h3>Nguyên âm đổi dạng khi có âm cuối</h3><table class="stack"><thead><tr><th>Đứng một mình</th><th>Có âm cuối</th><th>Ví dụ</th></tr></thead><tbody>
+<tr><td lang="th">◌ะ</td><td><span lang="th">◌ั◌</span></td><td><span lang="th" data-say="รัก">รัก</span> rák, yêu</td></tr>
+<tr><td lang="th">เ◌ะ</td><td><span lang="th">เ◌็◌</span></td><td><span lang="th" data-say="เล็ก">เล็ก</span> lếk, nhỏ</td></tr>
+<tr><td lang="th">แ◌ะ</td><td><span lang="th">แ◌็◌</span></td><td><span lang="th" data-say="แข็ง">แข็ง</span> khẻng, cứng</td></tr>
+<tr><td lang="th">โ◌ะ</td><td>không viết gì</td><td><span lang="th" data-say="นก">นก</span> nốk, con chim</td></tr>
+<tr><td lang="th">◌ือ</td><td><span lang="th">◌ื◌</span> (bỏ <span lang="th">อ</span>)</td><td><span lang="th" data-say="มืด">มืด</span> mựưt, tối</td></tr>
+<tr><td lang="th">เ◌อ</td><td><span lang="th">เ◌ิ◌</span></td><td><span lang="th" data-say="เดิน">เดิน</span> đơơn, đi bộ</td></tr>
+<tr><td><span lang="th">เ◌อ</span> gặp <span lang="th">ย</span></td><td><span lang="th">เ◌ย</span> (bỏ <span lang="th">อ</span>)</td><td><span lang="th" data-say="เคย">เคย</span> khơơi, đã từng</td></tr>
+<tr><td lang="th">◌ัว</td><td><span lang="th">◌ว◌</span> (bỏ <span lang="th">◌ั</span>)</td><td><span lang="th" data-say="สวย">สวย</span> sủai, đẹp</td></tr></tbody></table>`;
+const LUAT = `<table class="stack luat"><thead><tr><th>Lớp</th><th>Sống, không dấu</th><th>Chết, nguyên âm ngắn</th><th>Chết, nguyên âm dài</th><th><span class="dau" lang="th">◌่</span>máai ềêk</th><th><span class="dau" lang="th">◌้</span>máai thôô</th><th><span class="dau" lang="th">◌๊</span>máai trii</th><th><span class="dau" lang="th">◌๋</span>máai chàt-tà-waa</th></tr></thead><tbody>
+<tr><td><b>Trung</b></td><td>ngang <span lang="th" data-say="ปา">ปา</span></td><td>thấp <span lang="th" data-say="กับ">กับ</span></td><td>thấp <span lang="th" data-say="บาท">บาท</span></td><td>thấp <span lang="th" data-say="ป่า">ป่า</span></td><td>rơi <span lang="th" data-say="ป้า">ป้า</span></td><td>cao <span lang="th" data-say="โต๊ะ">โต๊ะ</span></td><td>lên <span lang="th" data-say="จ๋า">จ๋า</span></td></tr>
+<tr><td><b>Cao</b></td><td><b>lên</b> <span lang="th" data-say="ขา">ขา</span></td><td>thấp <span lang="th" data-say="ผัก">ผัก</span></td><td>thấp <span lang="th" data-say="ขวด">ขวด</span></td><td>thấp <span lang="th" data-say="ข่าว">ข่าว</span></td><td>rơi <span lang="th" data-say="ข้าว">ข้าว</span></td><td>–</td><td>–</td></tr>
+<tr><td><b>Thấp</b></td><td>ngang <span lang="th" data-say="มา">มา</span></td><td><b>cao</b> <span lang="th" data-say="รัก">รัก</span></td><td><b>rơi</b> <span lang="th" data-say="มาก">มาก</span></td><td><b>rơi</b> <span lang="th" data-say="แม่">แม่</span></td><td><b>cao</b> <span lang="th" data-say="ม้า">ม้า</span></td><td>–</td><td>–</td></tr></tbody></table>`;
 const LESSONS = [];
 const L = (w, k, t, th, goal, o) => LESSONS.push({id: LESSONS.length + 1, w, k, t, th, goal, intro: o.intro || [], letters: o.letters || '', vowels: o.vowels || '',
   items: rows(o.items).map(r => ({th: r[0], pa: r[1], vi: r[2], pic: r[3] || ''})),
@@ -105,10 +120,11 @@ const L = (w, k, t, th, goal, o) => LESSONS.push({id: LESSONS.length + 1, w, k, 
 /* ───────── TUẦN 1 ───────── */
 L(1, 'chu', 'Năm thanh điệu', 'เสียงวรรณยุกต์', 'Nghe ra 5 giọng của tiếng Thái và hiểu cách đọc phiên âm trong trang này', {
   intro: [
-    'Tiếng Thái giống tiếng Việt ở điểm tuyệt vời nhất: <b>có thanh điệu</b>. Cùng âm “maa” mà đổi giọng là đổi nghĩa. Bạn đã quen với 6 thanh rồi nên 5 thanh này học rất nhanh.',
-    'Phiên âm ở đây mượn dấu tiếng Việt: <b>không dấu</b> = ngang, <b>huyền</b> = thấp, <b>nặng</b> = rơi, <b>sắc</b> = cao, <b>hỏi</b> = lên. Dấu chỉ là gợi ý gần đúng, hãy bấm loa và bắt chước.',
-    'Thanh <b>rơi</b> là thanh lạ nhất: bắt đầu cao rồi thả xuống mềm mại như nói “ạ…” nũng nịu, không bị nghẹn như dấu nặng tiếng Việt.',
-    'Chữ viết đôi (<b>aa, ii, oo</b>) là đọc dài, viết đơn là đọc ngắn. Chữ <b>h</b> đi kèm (<b>kh, ph, th, chh</b>) là bật hơi mạnh. Riêng <b>ph</b> là “p” bật hơi, không phải “f”.'],
+    'Tiếng Thái giống tiếng Việt ở điểm tuyệt vời nhất: <b>có thanh điệu</b>. Cùng một âm “khaa” mà đổi giọng là đổi nghĩa: <b>คา</b> mắc kẹt, <b>ข่า</b> củ riềng, <b>ค่า</b> giá trị, <b>ค้า</b> buôn bán, <b>ขา</b> cái chân. Bạn đã quen với 6 thanh rồi nên 5 thanh này học rất nhanh.',
+    'Phiên âm ở đây mượn dấu tiếng Việt: <b>không dấu</b> = ngang, <b>huyền</b> = thấp, <b>nặng</b> = rơi, <b>sắc</b> = cao, <b>hỏi</b> = lên. Dấu chỉ là gợi ý gần đúng. <b>Nét màu nằm dưới mỗi tiếng</b> mới là đường giọng thật: nhìn nét lên xuống, bấm loa rồi bắt chước.',
+    'Thanh <b>rơi</b> là thanh lạ nhất, tiếng Việt không có dấu nào giống hẳn nên đành mượn dấu nặng. <b>Đừng đọc như dấu nặng!</b> Dấu nặng thì thấp, ngắn và nghẹn cổ. Thanh rơi bắt đầu <b>cao</b> rồi thả dài xuống, không nghẹn. Cứ thấy nét <b>đỏ</b> là thả giọng từ trên cao xuống.',
+    'Chữ viết đôi (<b>aa, ii, oo</b>) là đọc dài, viết đơn là đọc ngắn. Chữ <b>h</b> đi kèm (<b>kh, ph, th, chh</b>) là bật hơi mạnh. Riêng <b>ph</b> là “p” bật hơi, không phải “f”.',
+    'Chưa biết mặt chữ Thái cũng không sao: hai bài đầu bạn chỉ cần <b>nghe và nhìn phiên âm</b>, bài 3 mới học chữ. Biết trước hai điều cho đỡ lạ: câu Thái viết <b>liền, không cách từng từ</b>; và chữ <b>ห</b> đứng trước một số chữ như ม thì <b>câm</b>, nên หมา đọc “mảa”, ใหม่ đọc “mày”. Còn trong ห้า thì ห vẫn đọc là “h”.'],
   items: `
 มา|maa|đến, lại đây|
 ข่า|khàa|củ riềng|
@@ -127,7 +143,7 @@ Tiếng Thái có mấy thanh điệu?|5|4|6|8#Ngang, thấp, rơi, cao, lên: t
 Trong phiên âm của trang này, “mảa” (dấu hỏi) là thanh gì?|Thanh lên|Thanh thấp|Thanh rơi|Thanh cao#Dấu hỏi dùng để ghi thanh lên, như หมา (con chó).
 Âm “ph” trong phiên âm đọc thế nào?|“p” bật hơi mạnh|giống “ph” trong “phở”|giống “b”|không đọc#ph là p có bật hơi. Âm giống “ph” tiếng Việt được ghi là f.
 “maa” khác “ma” ở chỗ nào?|“maa” đọc dài hơn|“maa” đọc cao hơn|“maa” đọc hai lần|Không khác gì#Nguyên âm viết đôi là đọc dài.`,
-  tip: 'Câu líu lưỡi vui: “ไม้ใหม่ไม่ไหม้ไหม” nghĩa là “Gỗ mới không cháy, đúng không?”. Cả năm chữ đều nghe na ná “mai”, phải bắt đúng giọng mới hiểu.'});
+  tip: 'Câu líu lưỡi vui: “ไม้ใหม่ไม่ไหม้ไหม” nghĩa là “Gỗ mới không cháy, đúng không?”. Cả năm chữ đều nghe na ná “mai”, phải bắt đúng giọng mới hiểu: “máai mày mạy mạy mảy”.'});
 
 L(1, 'cau', 'Chào hỏi lịch sự', 'การทักทาย', 'Chào, cảm ơn, xin lỗi đúng phép lịch sự của người Thái', {
   intro: [
@@ -164,7 +180,8 @@ L(1, 'chu', '9 phụ âm trung', 'อักษรกลาง', 'Nhận mặt v�
   intro: [
     'Tiếng Thái có <b>44 phụ âm</b>, chia thành 3 lớp: <b>trung, cao, thấp</b>. Lớp quyết định cách đọc thanh, nên hãy nhớ chữ kèm lớp. Mình bắt đầu bằng lớp trung vì ít chữ và dễ nhất.',
     'Mỗi chữ có một tên gọi kèm con vật, đồ vật, kiểu “A con gà”. Ví dụ ก gọi là <b>koo kày</b> (ก gà). Khi đọc trong từ, ก chỉ là âm “k”.',
-    'Chữ <b>อ</b> đặc biệt: đứng đầu từ thì câm, chỉ để “đỡ” nguyên âm.'],
+    '<b>ก จ ต ป</b> đọc <b>không bật hơi</b>. Để tay trước miệng, gần như không thấy gió: ก như “c” trong “cá”, จ như “ch” trong “cha”, ต như “t” trong “ta”. Chữ <b>ป</b> hay sai nhất: đặt môi như sắp nói “b” nhưng cổ họng không rung, cũng không phả hơi. Còn ด và บ y hệt “đ” và “b” tiếng Việt.',
+    'Chữ <b>อ</b> đặc biệt: đứng đầu từ thì câm, chỉ để “đỡ” nguyên âm. ฎ ฏ đọc giống hệt ด ต nhưng rất ít gặp, chỉ cần nhận mặt.'],
   letters: 'กจฎฏดตบปอ',
   items: `
 กา|kaa|con quạ|
@@ -207,6 +224,7 @@ L(1, 'cau', 'Giới thiệu bản thân', 'แนะนำตัว', 'Nói tên
   intro: [
     'Khung câu đầu tiên của bạn: <b>[Tôi] + ชื่อ + [tên]</b> = “Tôi tên là…”. Không cần thêm chữ “là”.',
     'Nam tự xưng <b>ผม</b>, nữ tự xưng <b>ฉัน</b> hoặc trang trọng hơn là <b>ดิฉัน</b>. Gọi người đối diện là <b>คุณ</b>.',
+    '<b>ฉัน</b> viết ra là thanh lên, “chhản”. Nhưng khi nói chuyện, người Thái thường đọc thành <b>thanh cao</b>: “chhán”, và ดิฉัน thành “đì-chhán”. Nghe hai kiểu đều là một từ, bạn đọc theo phiên âm vẫn đúng.',
     '<b>เป็น</b> nghĩa là “là”, dùng cho nghề nghiệp, quốc tịch: ฉันเป็นคนเวียดนาม.'],
   items: `
 ผม|phổm|tôi (nam nói)|man
@@ -264,8 +282,10 @@ Chữ số Thái ๙ là số mấy?|9|6|7|1#๙ là 9 (เก้า), con số 
 
 L(2, 'chu', '11 phụ âm cao', 'อักษรสูง', 'Nhận mặt 11 chữ lớp cao', {
   intro: [
-    'Lớp cao gồm 11 chữ, đọc với <b>thanh lên</b> (dấu hỏi) khi không có dấu thanh. Vì vậy tên chữ cũng lên giọng: ข là “khỏo khày”.',
-    'ฃ hiện nay không còn dùng, chỉ cần nhận mặt. ศ ษ ส đều đọc là “s”, trong đó <b>ส</b> gặp nhiều nhất.'],
+    'Lớp cao gồm 11 chữ. Khi không có dấu thanh, <b>âm tiết sống</b> (kết thúc bằng nguyên âm dài hoặc âm vang m, n, ng…) đọc <b>thanh lên</b>: ขา “khảa”, ฝน “fổn”. Vì vậy tên chữ cũng lên giọng: ข là “khỏo khày”.',
+    'Còn <b>âm tiết chết</b> (kết thúc bằng k, t, p hoặc nguyên âm ngắn) thì lớp cao đọc <b>thanh thấp</b>: ขวด “khùat”, หก “hồk”. Bài 17 và 22 sẽ học kĩ phần sống chết này.',
+    'ข ฉ ฐ ถ ผ là âm <b>bật hơi</b>: để tay trước miệng phải thấy gió phả ra. ถ giống “th” trong “thỏ”. ข là “c” bật hơi, <b>không khàn trong cổ</b> như “kh” trong “khá”. ผ là “p” bật hơi, không phải “ph” trong “phở”.',
+    '<b>ฃ</b> là chữ cổ, ngày nay không còn từ nào dùng, chỉ cần nhận mặt. ศ ษ ส đều đọc là “s”, trong đó <b>ส</b> gặp nhiều nhất.'],
   letters: 'ขฃฉฐถผฝศษสห',
   items: `
 ขา|khảa|chân|leg
@@ -287,7 +307,8 @@ Nhóm nào toàn chữ đọc là “s”?|ศ ษ ส|ข ฃ ค|ถ ฐ ท|�
 L(2, 'chu', '9 nguyên âm ngắn', 'สระเสียงสั้น', 'Phân biệt cặp dài và ngắn', {
   intro: [
     'Mỗi nguyên âm dài có một người em sinh đôi đọc <b>ngắn, dứt khoát</b>. Nhiều âm ngắn được viết thêm <b>ะ</b> ở cuối: เ◌ dài, เ◌ะ ngắn.',
-    'Bí mật nhỏ: khi hai phụ âm đứng cạnh nhau mà không có nguyên âm, hãy tự thêm <b>“ô” ngắn</b>. Vì vậy นก đọc là “nốk”, คน đọc là “khôn”.'],
+    'Bí mật nhỏ: khi hai phụ âm đứng cạnh nhau mà không có nguyên âm, hãy tự thêm <b>“ô” ngắn</b>. Vì vậy นก đọc là “nốk”, คน đọc là “khôn”.',
+    'Tiếng chỉ có nguyên âm ngắn mà không có âm cuối thì dứt rất nhanh và thanh cũng đổi: จะ “chà”, และ “lé”. Đó là <b>âm tiết chết</b>, bài 17 sẽ giải thích.'],
   vowels: 'n',
   items: `
 จะ|chà|sẽ|
@@ -367,8 +388,10 @@ Phủ định của “เขาเป็นครู” là gì?|เขาไ�
 /* ───────── TUẦN 3 ───────── */
 L(3, 'chu', 'Phụ âm thấp: nhóm bật hơi', 'อักษรต่ำคู่', '14 chữ thấp có “anh em” bên lớp cao', {
   intro: [
-    'Lớp thấp có 24 chữ, mình chia làm hai bài. 14 chữ này có âm <b>giống các chữ lớp cao</b> (ค giống ข, ท giống ถ…) nhưng thanh khác: không dấu thì đọc <b>ngang</b>.',
-    'Hãy ưu tiên nhớ 6 chữ hay gặp: <b>ค ช ซ ท พ ฟ</b>. Các chữ ฆ ฌ ฑ ฒ ธ ภ chủ yếu nằm trong từ gốc Phạn, còn ฅ đã bỏ.'],
+    'Lớp thấp có 24 chữ, mình chia làm hai bài. 14 chữ này có âm <b>giống các chữ lớp cao</b> (ค giống ข, ท giống ถ…) nhưng thanh khác. Âm tiết sống không dấu đọc <b>ngang</b>: คา “khaa”, còn ขา “khảa”.',
+    'Âm tiết chết không dấu thì tùy nguyên âm: <b>ngắn</b> đọc <b>cao</b> (พัด “phát”), <b>dài</b> đọc <b>rơi</b> (ชอบ “chhọop”).',
+    'ค ช ท พ cũng <b>bật hơi mạnh</b> như ข ฉ ถ ผ. Đừng lẫn với bốn chữ không bật hơi ở bài 3: ก–ค, จ–ช, ต–ท, ป–พ. Để tay trước miệng: có gió là ค ช ท พ, không gió là ก จ ต ป.',
+    'Hãy ưu tiên nhớ 6 chữ hay gặp: <b>ค ช ซ ท พ ฟ</b>. Các chữ ฆ ฌ ฑ ฒ ธ ภ chủ yếu nằm trong từ gốc Phạn, còn <b>ฅ</b> là chữ cổ, nay không từ nào dùng nữa.'],
   letters: 'คฅฆชซฌฑฒทธพฟภฮ',
   items: `
 ควาย|khwaai|con trâu|water-buffalo
@@ -383,7 +406,7 @@ L(3, 'chu', 'Phụ âm thấp: nhóm bật hơi', 'อักษรต่ำค�
 ภูเขา|phuu-khảu|núi|mountain
 โทรศัพท์|thôô-rá-sàp|điện thoại|mobile-phone`,
   qs: `
-ขา đọc “khảa”. Vậy คา đọc thanh gì?|Thanh ngang: khaa|Thanh lên: khảa|Thanh thấp: khàa|Thanh rơi: khạa#ค là lớp thấp, không dấu thì đọc ngang.
+ขา đọc “khảa”. Vậy คา đọc thanh gì?|Thanh ngang: khaa|Thanh lên: khảa|Thanh thấp: khàa|Thanh rơi: khạa#ค là lớp thấp, âm tiết sống không dấu thì đọc ngang.
 Có tất cả bao nhiêu phụ âm thấp?|24|14|11|9#14 chữ bài này và 10 chữ bài sau.
 Chữ nào đọc là “f”?|ฟ|พ|ภ|ท#ฟ có đuôi kéo cao, là âm f.`,
   tip: 'พ ฟ chỉ khác ผ ฝ ở chiều xoay của vòng tròn đầu chữ. Ở cả hai cặp, chữ đuôi dài luôn là f.'});
@@ -504,7 +527,9 @@ Bạn|อร่อยมากครับ เช็คบิลด้วยค�
 L(4, 'chu', 'Nguyên âm ghép', 'สระประสม', 'ia, ưa, ua, ay, au, am', {
   intro: [
     'Tin vui: những vần này <b>gần như có sẵn trong tiếng Việt</b>. เ◌ีย như “bia”, เ◌ือ như “mưa”, ◌ัว như “mua”.',
-    'ไ và ใ đọc giống nhau, đều là “ay”. Tiếng Thái chỉ có đúng <b>20 từ</b> viết bằng ใ, còn lại dùng ไ.'],
+    'ไ và ใ đọc giống nhau, đều là “ay”. Tiếng Thái chỉ có đúng <b>20 từ</b> gốc viết bằng ใ (bảng bên dưới), còn lại dùng ไ. Hay nhầm nhất là <b>ได้</b> (được): viết bằng ไ, không phải ใ.',
+    '<b>ไ ใ เ◌า ◌ำ</b> đọc ngắn nhưng vẫn là <b>âm tiết sống</b>, vì bên trong có sẵn âm vang i, o, m ở cuối. Vì vậy ไฟ, เรา, ดำ đều đọc thanh ngang.'],
+  table: AI20,
   vowels: 'g',
   items: `
 เมีย|mia|vợ (thân mật)|
@@ -521,6 +546,7 @@ L(4, 'chu', 'Nguyên âm ghép', 'สระประสม', 'ia, ưa, ua, ay, a
 ทำ|tham|làm|hammer-and-wrench`,
   qs: `
 ใ và ไ khác nhau thế nào về cách đọc?|Đọc giống nhau, đều là “ay”|ใ dài, ไ ngắn|ใ là “au”, ไ là “ay”|ใ là “am”#Chỉ khác cách viết. 20 từ dùng ใ phải học thuộc.
+Từ nào viết bằng ไ chứ không phải ใ?|ได้ (được)|ใหม่ (mới)|ใจ (trái tim)|ใคร (ai)#ได้ không nằm trong 20 từ dùng ใ.
 ใจดี ghép từ “lòng” và “tốt”. Nghĩa là gì?|Tốt bụng|Đau tim|Yêu đời|Khỏe mạnh#ใจ (tấm lòng) + ดี (tốt) = tốt bụng.
 Từ บัว đọc là gì?|bua|boo|bau|bia#◌ัว là “ua”.`,
   tip: 'Rất nhiều từ cảm xúc có chữ ใจ: ดีใจ vui, เสียใจ buồn, ตกใจ giật mình. Học một được ba.'});
@@ -529,7 +555,9 @@ L(4, 'chu', 'Âm cuối: sống và chết', 'ตัวสะกด', '44 chữ 
   intro: [
     'Đứng cuối âm tiết, các phụ âm “rút gọn” lại còn <b>8 âm</b>: k, t, p (tắc) và ng, n, m, i, o (vang).',
     'Ví dụ ส đầu từ đọc “s”, nhưng cuối từ đọc “t”: รส = “rốt”. ร và ล cuối từ đều đọc “n”: อาหาร = “aa-hảan”.',
-    '<b>Âm tiết chết</b>: kết thúc bằng k, t, p hoặc nguyên âm ngắn. <b>Âm tiết sống</b>: kết thúc bằng âm vang hoặc nguyên âm dài. Tuần sau bạn sẽ dùng điều này để đoán thanh.'],
+    '<b>Âm tiết chết</b>: kết thúc bằng k, t, p, hoặc chỉ có <b>nguyên âm ngắn</b> mà không có âm cuối (จะ, และ). <b>Âm tiết sống</b>: kết thúc bằng âm vang hoặc nguyên âm dài.',
+    'Nhớ kĩ: <b>◌ำ ไ ใ เ◌า</b> đọc ngắn nhưng là <b>sống</b>, vì có sẵn âm vang m, i, o ở cuối: ทำ, ไป, ใจ, เรา. Tuần sau bạn sẽ dùng điều này để đoán thanh.',
+    'Nhắc lại <b>nguyên âm ẩn</b> ở bài 8: hai phụ âm đứng cạnh nhau mà không có nguyên âm thì thêm “ô” ngắn: รถ “rốt”, ลม “lôm”. Ba phụ âm như ถนน thì chữ đầu thêm “a” ngắn: “thà-nổn”. Vài nguyên âm khác thì <b>đổi dạng</b> khi có âm cuối, xem bảng thứ hai.'],
   table: `<table class="stack"><thead><tr><th>Âm cuối</th><th>Các chữ</th><th>Ví dụ</th><th>Loại</th></tr></thead><tbody>
 <tr><td>k</td><td lang="th">ก ข ค ฆ</td><td><span lang="th">มาก</span> mạak</td><td>chết</td></tr>
 <tr><td>t</td><td lang="th">ด ต จ ช ซ ฎ ฏ ฐ ฑ ฒ ถ ท ธ ศ ษ ส</td><td><span lang="th">รถ</span> rốt</td><td>chết</td></tr>
@@ -538,7 +566,7 @@ L(4, 'chu', 'Âm cuối: sống và chết', 'ตัวสะกด', '44 chữ 
 <tr><td>n</td><td lang="th">น ณ ญ ร ล ฬ</td><td><span lang="th">อาหาร</span> aa-hảan</td><td>sống</td></tr>
 <tr><td>m</td><td lang="th">ม</td><td><span lang="th">ลม</span> lôm</td><td>sống</td></tr>
 <tr><td>i</td><td lang="th">ย</td><td><span lang="th">สวย</span> sủai</td><td>sống</td></tr>
-<tr><td>o</td><td lang="th">ว</td><td><span lang="th">แมว</span> meeo</td><td>sống</td></tr></tbody></table>`,
+<tr><td>o</td><td lang="th">ว</td><td><span lang="th">แมว</span> meeo</td><td>sống</td></tr></tbody></table>` + DOIDANG,
   items: `
 มาก|mạak|nhiều, rất|
 รัก|rák|yêu|two-hearts
@@ -555,7 +583,9 @@ L(4, 'chu', 'Âm cuối: sống và chết', 'ตัวสะกด', '44 chữ 
   qs: `
 Chữ ส đứng cuối từ đọc thành âm gì?|t|s|n|k#Ví dụ รส (vị) đọc “rốt”.
 Chữ ร đứng cuối từ อาหาร đọc thành âm gì?|n|r|l|t#ร và ล cuối từ đều đọc n.
-Âm tiết nào là “âm tiết chết”?|รัก|มา|ลม|แมว#Kết thúc bằng k, t, p hoặc nguyên âm ngắn là chết.`,
+Âm tiết nào là “âm tiết chết”?|รัก|มา|ลม|แมว#Kết thúc bằng k, t, p hoặc nguyên âm ngắn là chết.
+Nhóm nào là âm tiết sống dù đọc ngắn?|ทำ, ไป, เรา|จะ, และ, เตะ|รัก, นก, รถ|วัด, กลับ, หยุด#◌ำ ไ ใ เ◌า có sẵn âm vang m, i, o ở cuối nên tính là sống.
+สวย đọc “sủai”. Nguyên âm trong từ này là gì?|◌ัว đã đổi dạng, chỉ còn ว|ว đọc là “w”|เ◌อ|◌า#◌ัว (ua) có âm cuối thì bỏ ◌ั, chỉ viết ว: สวย, ขวด.`,
   tip: 'Âm cuối k, t, p của Thái không bật ra, khép miệng lại như “các”, “mát”, “đẹp” trong tiếng Việt. Người Việt đọc chuẩn sẵn!'});
 
 L(4, 'tu', 'Màu sắc', 'สี', 'Gọi tên 12 màu', {
@@ -649,11 +679,12 @@ L(5, 'chu', '4 dấu thanh với phụ âm trung', 'วรรณยุกต์ 
     'Tiếng Thái có 4 dấu thanh, viết trên phụ âm: <b>◌่ ◌้ ◌๊ ◌๋</b>. Phụ âm trung dễ nhất vì dùng được cả bốn và đọc đúng thứ tự.',
     'Âm tiết <b>chết</b> không dấu của phụ âm trung luôn đọc <b>thấp</b>: จะ “chà”, บาท “bàat”.'],
   table: `<table class="stack"><thead><tr><th>Dấu</th><th>Tên dấu</th><th>Phụ âm trung đọc</th><th>Ví dụ</th></tr></thead><tbody>
-<tr><td>không dấu</td><td></td><td>ngang</td><td><span lang="th">ปา</span> paa, ném</td></tr>
-<tr><td lang="th">◌่</td><td><span lang="th">ไม้เอก</span> máai ềêk</td><td>thấp</td><td><span lang="th">ป่า</span> pàa, rừng</td></tr>
-<tr><td lang="th">◌้</td><td><span lang="th">ไม้โท</span> máai thôô</td><td>rơi</td><td><span lang="th">ป้า</span> pạa, bác gái</td></tr>
-<tr><td lang="th">◌๊</td><td><span lang="th">ไม้ตรี</span> máai trii</td><td>cao</td><td><span lang="th">โต๊ะ</span> tố, cái bàn</td></tr>
-<tr><td lang="th">◌๋</td><td><span lang="th">ไม้จัตวา</span> máai chàt-tà-waa</td><td>lên</td><td><span lang="th">จ๋า</span> chảa, dạ ơi</td></tr></tbody></table>`,
+<tr><td>không dấu, sống</td><td></td><td>ngang</td><td><span lang="th">ปา</span> paa, ném</td></tr>
+<tr><td>không dấu, chết</td><td></td><td>thấp</td><td><span lang="th">บาท</span> bàat, đồng baht</td></tr>
+<tr><td lang="th" class="dau">◌่</td><td><span lang="th">ไม้เอก</span> máai ềêk</td><td>thấp</td><td><span lang="th">ป่า</span> pàa, rừng</td></tr>
+<tr><td lang="th" class="dau">◌้</td><td><span lang="th">ไม้โท</span> máai thôô</td><td>rơi</td><td><span lang="th">ป้า</span> pạa, bác gái</td></tr>
+<tr><td lang="th" class="dau">◌๊</td><td><span lang="th">ไม้ตรี</span> máai trii</td><td>cao</td><td><span lang="th">โต๊ะ</span> tố, cái bàn</td></tr>
+<tr><td lang="th" class="dau">◌๋</td><td><span lang="th">ไม้จัตวา</span> máai chàt-tà-waa</td><td>lên</td><td><span lang="th">จ๋า</span> chảa, dạ ơi</td></tr></tbody></table>`,
   items: `
 ปา|paa|ném|
 ป่า|pàa|rừng|deciduous-tree
@@ -677,11 +708,9 @@ Dấu ◌๊ và ◌๋ chỉ đi với lớp nào?|Phụ âm trung|Phụ âm ca
 L(5, 'chu', 'Quy tắc thanh: cao và thấp', 'วรรณยุกต์ (๒)', 'Bảng quy tắc đầy đủ để đoán thanh của mọi từ', {
   intro: [
     'Cùng một dấu nhưng lớp phụ âm khác nhau sẽ ra thanh khác nhau. Lớp cao và lớp thấp chỉ dùng hai dấu ◌่ và ◌้.',
+    'Đọc bảng theo thứ tự này: <b>có dấu thanh</b> thì xem lớp và dấu, khỏi xét sống chết. <b>Không có dấu</b> thì xem lớp rồi xét sống hay chết. Nhớ là ◌ำ ไ ใ เ◌า tính là sống.',
     'Điểm dễ nhầm nhất nằm ở lớp thấp: <b>◌่ đọc rơi, ◌้ đọc cao</b>. Ví dụ ไม่ “mạy”, ม้า “máa”.'],
-  table: `<table class="stack"><thead><tr><th>Lớp</th><th>Sống, không dấu</th><th>Chết, ngắn</th><th>Chết, dài</th><th>◌่</th><th>◌้</th><th>◌๊</th><th>◌๋</th></tr></thead><tbody>
-<tr><td><b>Trung</b></td><td>ngang</td><td>thấp</td><td>thấp</td><td>thấp</td><td>rơi</td><td>cao</td><td>lên</td></tr>
-<tr><td><b>Cao</b></td><td>lên</td><td>thấp</td><td>thấp</td><td>thấp</td><td>rơi</td><td>–</td><td>–</td></tr>
-<tr><td><b>Thấp</b></td><td>ngang</td><td>cao</td><td>rơi</td><td>rơi</td><td>cao</td><td>–</td><td>–</td></tr></tbody></table>`,
+  table: LUAT,
   items: `
 ข้าง|khạang|bên cạnh|
 ถ้า|thạa|nếu|
@@ -751,7 +780,7 @@ L(5, 'tu', 'Động vật', 'สัตว์', '14 con vật đáng yêu', {
   qs: `
 Con vật biểu tượng của Thái Lan là gì?|ช้าง|เสือ|ลิง|เป็ด#Voi (ช้าง) là con vật quốc gia của Thái Lan.
 “Ba con chim” nói thế nào?|นกสามตัว|สามนกตัว|สามตัวนก|ตัวนกสาม#Danh từ + số + loại từ.`,
-  tip: 'ผีเสื้อ ghép từ ผี (ma) và เสื้อ (áo): “con ma mặc áo” chính là con bướm.'});
+  tip: 'ผีเสื้อ là con bướm. Nhìn mặt chữ thấy ผี (ma) và เสื้อ (áo), bạn cứ nhớ vui là “con ma mặc áo”. Đây chỉ là mẹo nhớ, không phải gốc của từ.'});
 
 L(5, 'cau', 'Loại từ và đếm đồ vật', 'ลักษณนาม', 'Đếm người, ly, chai, quyển đúng kiểu Thái', {
   intro: [
@@ -1055,7 +1084,7 @@ L(7, 'chu', 'Phụ âm kép và ห dẫn', 'คำควบกล้ำแล�
   intro: [
     '<b>Phụ âm kép</b>: hai phụ âm đọc liền, chữ thứ hai là ร, ล hoặc ว. ปลา “plaa”, กลับ “klàp”, ขวา “khwảa”.',
     '<b>ห dẫn</b>: ห đứng trước chữ lớp thấp thì câm, nhưng biến cả từ thành <b>lớp cao</b>. หมา đọc “mảa” chứ không phải “hama”. Tương tự, อ dẫn ย trong đúng 4 từ: <b>อย่า อยู่ อย่าง อยาก</b>.',
-    'Hai phụ âm đầu không ghép được thì chèn “a” ngắn: ตลาด “tà-làat”, ขนม “khà-nổm”. Riêng ทร trong nhiều từ đọc là “s”: ทราย “saai”.'],
+    'Hai phụ âm đầu không ghép được thì chèn “a” ngắn: ตลาด “tà-làat”, ขนม “khà-nổm”. Riêng ทร trong nhiều từ đọc là “s”: ทราย “saai”, và ร trong จริง thì câm: “ching”.'],
   items: `
 กรุงเทพ|krung-thệêp|Bangkok|cityscape
 เพลง|phlêêng|bài hát|musical-notes
@@ -1189,7 +1218,7 @@ Ký hiệu ๆ có nghĩa gì?|Lặp lại từ trước|Dấu chấm hết|Dấ
 L(8, 'cau', 'Đọc đoạn văn đầu tiên', 'อ่านเรื่องสั้น', 'Đọc trọn một đoạn văn bằng tất cả những gì đã học', {
   intro: [
     'Tiếng Thái viết liền, <b>không cách giữa các từ</b>. Khoảng trắng chỉ dùng để ngắt ý, như dấu phẩy, dấu chấm. Mắt bạn sẽ tự tách từ khi vốn từ đủ nhiều.',
-    'Đọc từng câu bên dưới, bấm loa nghe, rồi che phần tiếng Việt và thử tự dịch nhé.'],
+    'Đọc từng câu bên dưới, bấm loa nghe, rồi bấm <b>Che nghĩa</b> và thử tự dịch nhé.'],
   items: `
 เที่ยว|thịao|đi chơi, du lịch|luggage
 กับ|kàp|với, cùng|

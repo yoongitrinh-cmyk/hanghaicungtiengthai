@@ -18,4 +18,4 @@ Chỉ dùng để học, **không dùng cho mục đích thương mại**, vì m
 - Tranh: Fluent Emoji của Microsoft (MIT)
 - Nét chữ mẫu: dựng từ phông Noto Sans Thai Looped (OFL)
 
-Âm mẫu đã được kiểm bằng máy (một bộ nhận dạng tiếng Thái độc lập và bộ chấm phát âm của trang). Nội dung tiếng Thái, âm mẫu và thứ tự nét chưa có người bản ngữ duyệt.
+Âm mẫu đã được kiểm bằng máy (một bộ nhận dạng tiếng Thái độc lập, bộ chấm phát âm của trang, và phép đo đường cao độ của 5 thanh). 57 từ giọng máy được chỉnh cao độ cho đúng thanh. Nội dung tiếng Thái, âm mẫu và thứ tự nét chưa có người bản ngữ duyệt.
