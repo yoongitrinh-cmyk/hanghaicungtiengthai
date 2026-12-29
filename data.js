@@ -225,7 +225,8 @@ L(1, 'cau', 'Giới thiệu bản thân', 'แนะนำตัว', 'Nói tên
     'Khung câu đầu tiên của bạn: <b>[Tôi] + ชื่อ + [tên]</b> = “Tôi tên là…”. Không cần thêm chữ “là”.',
     'Nam tự xưng <b>ผม</b>, nữ tự xưng <b>ฉัน</b> hoặc trang trọng hơn là <b>ดิฉัน</b>. Gọi người đối diện là <b>คุณ</b>.',
     '<b>ฉัน</b> viết ra là thanh lên, “chhản”. Nhưng khi nói chuyện, người Thái thường đọc thành <b>thanh cao</b>: “chhán”, và ดิฉัน thành “đì-chhán”. Nghe hai kiểu đều là một từ, bạn đọc theo phiên âm vẫn đúng.',
-    '<b>เป็น</b> nghĩa là “là”, dùng cho nghề nghiệp, quốc tịch: ฉันเป็นคนเวียดนาม.'],
+    '<b>เป็น</b> nghĩa là “là”, dùng cho nghề nghiệp, quốc tịch: ฉันเป็นคนเวียดนาม.',
+    '“Cũng” là <b>ก็</b> (kọo), đứng sau chủ ngữ, trước động từ: ฉันก็เป็นคนเวียดนาม = tôi cũng là người Việt Nam.'],
   items: `
 ผม|phổm|tôi (nam nói)|man
 ฉัน|chhản|tôi (nữ nói)|woman
@@ -257,7 +258,8 @@ Bạn nam tự xưng là gì?|ผม|ฉัน|ดิฉัน|คุณ#ผม 
 L(2, 'tu', 'Số từ 0 đến 10', 'ตัวเลข ๐–๑๐', 'Đếm đến 10 và nhận mặt chữ số Thái', {
   intro: [
     'Thái có bộ chữ số riêng: <b>๐ ๑ ๒ ๓ ๔ ๕ ๖ ๗ ๘ ๙</b>. Ngoài đời dùng số thường là chính, nhưng bạn sẽ gặp số Thái trên bảng giá vé, chùa, tiền giấy.',
-    'Để ý สาม (sảam), สี่ (sìi) và สิบ (sìp): nghe hơi giống “tam, tứ, thập” đó.'],
+    'Để ý สาม (sảam), สี่ (sìi) và สิบ (sìp): nghe hơi giống “tam, tứ, thập” đó.',
+    'Trên chữ ย của ศูนย์ có dấu <b>◌์</b>. Chữ nào mang dấu này thì <b>câm</b>, nên ศูนย์ chỉ đọc “sủun”.'],
   items: `
 ศูนย์|sủun|số 0|t:๐
 หนึ่ง|nừng|số 1|t:๑
@@ -360,7 +362,8 @@ L(2, 'cau', 'Câu với “là” và “không phải”', 'เป็น / ไ�
   intro: [
     'Trật tự câu Thái y như tiếng Việt: <b>Chủ ngữ + động từ + tân ngữ</b>. Không chia động từ, không đổi theo số nhiều.',
     '<b>เป็น</b>: là (nghề, quốc tịch). <b>คือ</b>: chính là (giới thiệu, định nghĩa). Phủ định của cả hai là <b>ไม่ใช่</b>.',
-    'Thêm <b>ใช่ไหม</b> vào cuối câu để hỏi “…phải không?”. “Của” là <b>ของ</b>, cũng đứng y như tiếng Việt: เพื่อนของฉัน = bạn của tôi.'],
+    'Thêm <b>ใช่ไหม</b> vào cuối câu để hỏi “…phải không?”. “Của” là <b>ของ</b>, cũng đứng y như tiếng Việt: เพื่อนของฉัน = bạn của tôi.',
+    '<b>นี่</b> (nịi, đây) và <b>นั่น</b> (nạn, đó) đứng một mình, thanh rơi. Muốn nói “cái <b>này</b>, cái <b>kia</b>” thì đổi sang thanh cao: <b>นี้</b> (níi), <b>นั้น</b> (nán), như อันนี้ = cái này.'],
   items: `
 ใช่|chhạy|đúng, phải|check-mark-button
 ไม่ใช่|mạy chhạy|không phải|cross-mark
@@ -466,7 +469,8 @@ Từ nào nghĩa là “xào”?|ผัด|ต้ม|แกง|ยำ#Như trong
 L(3, 'tu', 'Đồ uống và vị', 'เครื่องดื่มและรสชาติ', 'Gọi trà sữa Thái và tả mùi vị', {
   intro: [
     'Tính từ đứng <b>sau</b> danh từ như tiếng Việt: ชา (trà) + เย็น (lạnh) = ชาเย็น, trà sữa Thái.',
-    'Muốn nói “rất”, thêm <b>มาก</b> ra sau: อร่อยมาก = ngon lắm. “Không cay” là ไม่เผ็ด, nhưng ở Thái “không cay” vẫn có thể… hơi cay!'],
+    'Muốn nói “rất”, thêm <b>มาก</b> ra sau: อร่อยมาก = ngon lắm. “Không cay” là ไม่เผ็ด, nhưng ở Thái “không cay” vẫn có thể… hơi cay!',
+    'Nối hai ý trái nhau bằng <b>แต่</b> (tèe, nhưng): อร่อยแต่เผ็ด = ngon nhưng cay.'],
   items: `
 น้ำ|náam|nước|droplet
 น้ำเปล่า|náam-plàao|nước lọc|cup-with-straw
@@ -557,7 +561,8 @@ L(4, 'chu', 'Âm cuối: sống và chết', 'ตัวสะกด', '44 chữ 
     'Ví dụ ส đầu từ đọc “s”, nhưng cuối từ đọc “t”: รส = “rốt”. ร và ล cuối từ đều đọc “n”: อาหาร = “aa-hảan”.',
     '<b>Âm tiết chết</b>: kết thúc bằng k, t, p, hoặc chỉ có <b>nguyên âm ngắn</b> mà không có âm cuối (จะ, และ). <b>Âm tiết sống</b>: kết thúc bằng âm vang hoặc nguyên âm dài.',
     'Nhớ kĩ: <b>◌ำ ไ ใ เ◌า</b> đọc ngắn nhưng là <b>sống</b>, vì có sẵn âm vang m, i, o ở cuối: ทำ, ไป, ใจ, เรา. Tuần sau bạn sẽ dùng điều này để đoán thanh.',
-    'Nhắc lại <b>nguyên âm ẩn</b> ở bài 8: hai phụ âm đứng cạnh nhau mà không có nguyên âm thì thêm “ô” ngắn: รถ “rốt”, ลม “lôm”. Ba phụ âm như ถนน thì chữ đầu thêm “a” ngắn: “thà-nổn”. Vài nguyên âm khác thì <b>đổi dạng</b> khi có âm cuối, xem bảng thứ hai.'],
+    'Nhắc lại <b>nguyên âm ẩn</b> ở bài 8: hai phụ âm đứng cạnh nhau mà không có nguyên âm thì thêm “ô” ngắn: รถ “rốt”, ลม “lôm”. Ba phụ âm như ถนน thì chữ đầu thêm “a” ngắn: “thà-nổn”. Vài nguyên âm khác thì <b>đổi dạng</b> khi có âm cuối, xem bảng thứ hai.',
+    'Gặp dấu <b>◌์</b> thì bỏ hẳn chữ bên dưới, đừng đọc thành âm cuối: เบียร์ “bia”, รถเมล์ “rốt-mêê”. Dấu này tên là ทัณฑฆาต (than-thá-khạat), hay có trong từ mượn tiếng Phạn và tiếng Anh.'],
   table: `<table class="stack"><thead><tr><th>Âm cuối</th><th>Các chữ</th><th>Ví dụ</th><th>Loại</th></tr></thead><tbody>
 <tr><td>k</td><td lang="th">ก ข ค ฆ</td><td><span lang="th">มาก</span> mạak</td><td>chết</td></tr>
 <tr><td>t</td><td lang="th">ด ต จ ช ซ ฎ ฏ ฐ ฑ ฒ ถ ท ธ ศ ษ ส</td><td><span lang="th">รถ</span> rốt</td><td>chết</td></tr>
@@ -677,7 +682,8 @@ Trái nghĩa của แพง là gì?|ถูก|ลด|ขาย|ใหม่#�
 L(5, 'chu', '4 dấu thanh với phụ âm trung', 'วรรณยุกต์ (๑)', 'Đọc đúng thanh khi thấy ่ ้ ๊ ๋', {
   intro: [
     'Tiếng Thái có 4 dấu thanh, viết trên phụ âm: <b>◌่ ◌้ ◌๊ ◌๋</b>. Phụ âm trung dễ nhất vì dùng được cả bốn và đọc đúng thứ tự.',
-    'Âm tiết <b>chết</b> không dấu của phụ âm trung luôn đọc <b>thấp</b>: จะ “chà”, บาท “bàat”.'],
+    'Âm tiết <b>chết</b> không dấu của phụ âm trung luôn đọc <b>thấp</b>: จะ “chà”, บาท “bàat”.',
+    'Chỗ đặt dấu: trên phụ âm đầu (ป่า). Có hai phụ âm đầu thì đặt trên <b>chữ thứ hai</b> (ใกล้, กว้าง). Đã có nguyên âm ở trên đầu thì đặt <b>trên nguyên âm</b> (ที่, ซื้อ).'],
   table: `<table class="stack"><thead><tr><th>Dấu</th><th>Tên dấu</th><th>Phụ âm trung đọc</th><th>Ví dụ</th></tr></thead><tbody>
 <tr><td>không dấu, sống</td><td></td><td>ngang</td><td><span lang="th">ปา</span> paa, ném</td></tr>
 <tr><td>không dấu, chết</td><td></td><td>thấp</td><td><span lang="th">บาท</span> bàat, đồng baht</td></tr>
@@ -785,7 +791,8 @@ Con vật biểu tượng của Thái Lan là gì?|ช้าง|เสือ|ล
 L(5, 'cau', 'Loại từ và đếm đồ vật', 'ลักษณนาม', 'Đếm người, ly, chai, quyển đúng kiểu Thái', {
   intro: [
     'Công thức: <b>danh từ + số + loại từ</b>. Tiếng Việt nói “ba quyển sách”, tiếng Thái nói “sách ba quyển”: หนังสือสามเล่ม.',
-    'Hỏi số lượng: <b>danh từ + กี่ + loại từ</b>. มีกี่คน = có mấy người? Quên loại từ thì dùng <b>อัน</b> cho đồ vật nhỏ.'],
+    'Hỏi số lượng: <b>danh từ + กี่ + loại từ</b>. มีกี่คน = có mấy người? Quên loại từ thì dùng <b>อัน</b> cho đồ vật nhỏ.',
+    'Nói “này, kia” cũng cần loại từ: <b>danh từ + loại từ + นี้ / นั้น</b>. แมวตัวนี้ = con mèo này. Có số thì số đứng trước loại từ: แมวสองตัวนี้ = hai con mèo này.'],
   items: `
 คน|khôn|loại từ cho người|person
 ตัว|tua|loại từ cho con vật, quần áo|paw-prints
@@ -815,7 +822,8 @@ L(5, 'cau', 'Loại từ và đếm đồ vật', 'ลักษณนาม', '�
 L(6, 'tu', 'Các ngày trong tuần', 'วันในสัปดาห์', 'Nói thứ mấy và màu may mắn của ngày', {
   intro: [
     'Ngày nào cũng bắt đầu bằng <b>วัน</b> (wan), rồi đến tên một vì sao: mặt trăng, sao Hỏa…',
-    'Người Thái gán cho mỗi ngày một <b>màu may mắn</b>. Các ô màu bên dưới chính là màu của ngày đó, mượn luôn để nhớ bài nhé!'],
+    'Người Thái gán cho mỗi ngày một <b>màu may mắn</b>. Các ô màu bên dưới chính là màu của ngày đó, mượn luôn để nhớ bài nhé!',
+    'Tên ngày có nhiều dấu câm <b>◌์</b>: จันทร์ “chan”, ศุกร์ “sùk”, เสาร์ “sảu”, อาทิตย์ “aa-thít”. Ở จันทร์, cả chữ ท đứng trước cũng câm theo.'],
   items: `
 วันจันทร์|wan-chan|thứ Hai|c:#FFE27A
 วันอังคาร|wan-ang-khaan|thứ Ba|c:#FFA9C6
@@ -839,12 +847,13 @@ Màu may mắn của thứ Hai ở Thái là gì?|Vàng|Đỏ|Tím|Xanh lá#Th�
 L(6, 'tu', 'Giờ giấc', 'เวลา', 'Xem giờ theo kiểu Thái', {
   intro: [
     'Người Thái chia ngày thành nhiều khung và mỗi khung có <b>từ chỉ giờ riêng</b>. Nghe lạ, nhưng nhìn bảng một lúc là quen.',
-    'Mốc hay nhầm: 7 giờ tối là <b>หนึ่งทุ่ม</b>, nghĩa là “1 giờ tối”, đếm lại từ 1. Lịch trình, vé tàu thì dùng giờ 24 cho chắc.'],
+    'Mốc hay nhầm: 7 giờ tối là <b>หนึ่งทุ่ม</b>, nghĩa là “1 giờ tối”, đếm lại từ 1.',
+    'Lịch tàu xe, tin tức thì dùng giờ 24: <b>số + นาฬิกา</b> (naa-lí-kaa). 14:00 = สิบสี่นาฬิกา.'],
   table: `<table class="stack"><thead><tr><th>Khung giờ</th><th>Cách nói</th><th>Ví dụ</th></tr></thead><tbody>
 <tr><td>1–5 giờ sáng</td><td><span lang="th">ตี</span> + số</td><td>3:00 <span lang="th">ตีสาม</span> tii sảam</td></tr>
 <tr><td>6–11 giờ sáng</td><td>số + <span lang="th">โมงเช้า</span></td><td>8:00 <span lang="th">แปดโมงเช้า</span> pèet môông chháao</td></tr>
 <tr><td>12 giờ trưa</td><td lang="th">เที่ยง</td><td>12:00 <span lang="th">เที่ยง</span> thịang</td></tr>
-<tr><td>1–3 giờ chiều</td><td><span lang="th">บ่าย</span> + số + <span lang="th">โมง</span></td><td>14:00 <span lang="th">บ่ายสองโมง</span> bàai sỏong môông</td></tr>
+<tr><td>1–3 giờ chiều</td><td><span lang="th">บ่าย</span> + số + <span lang="th">โมง</span>, riêng 1 giờ thường bỏ số</td><td>13:00 <span lang="th">บ่ายโมง</span> bàai môông<br>14:00 <span lang="th">บ่ายสองโมง</span> bàai sỏong môông</td></tr>
 <tr><td>4–6 giờ chiều</td><td>số + <span lang="th">โมงเย็น</span></td><td>17:00 <span lang="th">ห้าโมงเย็น</span> hạa môông yên</td></tr>
 <tr><td>7–11 giờ tối</td><td>số (đếm từ 1) + <span lang="th">ทุ่ม</span></td><td>20:00 <span lang="th">สองทุ่ม</span> sỏong thụm</td></tr>
 <tr><td>12 giờ đêm</td><td lang="th">เที่ยงคืน</td><td>0:00 <span lang="th">เที่ยงคืน</span> thịang-khưưn</td></tr></tbody></table>`,
@@ -867,6 +876,7 @@ L(6, 'tu', 'Giờ giấc', 'เวลา', 'Xem giờ theo kiểu Thái', {
 ตอนนี้/สอง/ทุ่ม/ครึ่ง|toon-níi sỏong thụm khrựng|Bây giờ là 8 giờ rưỡi tối.`,
   qs: `
 สามทุ่ม là mấy giờ?|21:00|15:00|3:00|19:00#ทุ่ม đếm từ 7 giờ tối: 1 ทุ่ม = 19:00, 3 ทุ่ม = 21:00.
+บ่ายโมง là mấy giờ?|13:00|12:00|15:00|19:00#1 giờ chiều thường bỏ số 1, chỉ nói บ่ายโมง.
 ตีสอง là mấy giờ?|2:00 sáng|14:00|20:00|12:00#ตี dùng cho 1 đến 5 giờ sáng.
 9 giờ sáng nói thế nào?|เก้าโมงเช้า|เก้าทุ่ม|ตีเก้า|เก้าโมงเย็น#6 đến 11 giờ sáng: số + โมงเช้า.`,
   tip: 'ทุ่ม là tiếng trống, โมง là tiếng chiêng: ngày xưa người ta đánh trống ban đêm, đánh chiêng ban ngày để báo giờ.'});
@@ -874,7 +884,8 @@ L(6, 'tu', 'Giờ giấc', 'เวลา', 'Xem giờ theo kiểu Thái', {
 L(6, 'cau', 'Hôm qua, hôm nay, ngày mai', 'เมื่อวาน วันนี้ พรุ่งนี้', 'Nói quá khứ, hiện tại, tương lai mà không cần chia động từ', {
   intro: [
     'Động từ Thái <b>không bao giờ biến đổi</b>. Chỉ cần thêm từ nhỏ, y như “đã, đang, sẽ” của mình.',
-    '<b>กำลัง + động từ</b> = đang. <b>จะ + động từ</b> = sẽ. <b>động từ + แล้ว</b> = rồi (đứng cuối). <b>เคย + động từ</b> = đã từng. <b>ยังไม่ + động từ</b> = chưa.'],
+    '<b>กำลัง + động từ</b> = đang. <b>จะ + động từ</b> = sẽ. <b>động từ + แล้ว</b> = rồi (đứng cuối). <b>เคย + động từ</b> = đã từng. <b>ยังไม่ + động từ</b> = chưa.',
+    '“Đã không làm” là <b>ไม่ได้ + động từ</b>: เมื่อวานฉันไม่ได้ไป = hôm qua tôi không đi. Đừng lẫn với ไปไม่ได้ = không đi được.'],
   items: `
 วันนี้|wan-níi|hôm nay|calendar
 เมื่อวาน|mựa-waan|hôm qua|last-quarter-moon-face
@@ -931,7 +942,8 @@ L(6, 'tu', 'Động từ hằng ngày', 'กิจวัตรประจำว
 L(6, 'cau', 'Các từ để hỏi', 'คำถาม', 'Ai, gì, đâu, khi nào, tại sao, thế nào', {
   intro: [
     'Từ để hỏi nằm <b>đúng chỗ của câu trả lời</b>, không đảo lên đầu: คุณไปไหน = bạn đi đâu. Giống hệt tiếng Việt!',
-    'Câu hỏi có/không: thêm <b>ไหม</b> cuối câu. Trả lời “có” bằng cách lặp lại động từ: ชอบไหม? – ชอบ. “Không” thì ไม่ชอบ.'],
+    'Câu hỏi có/không: thêm <b>ไหม</b> cuối câu. Trả lời “có” bằng cách lặp lại động từ: ชอบไหม? – ชอบ. “Không” thì ไม่ชอบ.',
+    '<b>ไหม</b> chỉ đi sau động từ hoặc tính từ: ชอบไหม, แพงไหม. Muốn xác nhận “là … phải không” thì dùng <b>ใช่ไหม</b> ở bài 10: คุณเป็นคนไทยใช่ไหม.'],
   items: `
 ใคร|khray|ai|bust-in-silhouette
 อะไร|à-ray|gì, cái gì|red-question-mark
@@ -966,7 +978,7 @@ Trả lời câu hỏi ทำไม bằng từ nào?|เพราะ|หรื�
 L(7, 'tu', 'Phương tiện và địa điểm', 'การเดินทาง', 'Biết mình đi bằng gì và đi đâu', {
   intro: [
     '<b>รถ</b> là xe nói chung: รถไฟ (xe lửa), รถเมล์ (xe buýt), รถไฟฟ้า (tàu điện). <b>โรง</b> là nhà lớn: โรงเรียน trường, โรงแรม khách sạn, โรงพยาบาล bệnh viện.',
-    'Nói “đi bằng”: ไป + nơi + <b>โดย</b> hoặc <b>นั่ง</b> + phương tiện. ฉันนั่งรถไฟฟ้า = tôi đi tàu điện (ngồi tàu điện).'],
+    'Nói “đi bằng” theo thứ tự: <b>นั่ง</b> (ngồi) hoặc <b>ขึ้น</b> (lên) <b>+ phương tiện + ไป + nơi</b>. ฉันนั่งรถไฟฟ้าไปตลาด = tôi đi tàu điện đến chợ. Hỏi cách đi: ไปตลาดยังไง.'],
   items: `
 รถเมล์|rốt-mêê|xe buýt|bus
 รถไฟ|rốt-fay|tàu hỏa|locomotive
@@ -1084,7 +1096,9 @@ L(7, 'chu', 'Phụ âm kép và ห dẫn', 'คำควบกล้ำแล�
   intro: [
     '<b>Phụ âm kép</b>: hai phụ âm đọc liền, chữ thứ hai là ร, ล hoặc ว. ปลา “plaa”, กลับ “klàp”, ขวา “khwảa”.',
     '<b>ห dẫn</b>: ห đứng trước chữ lớp thấp thì câm, nhưng biến cả từ thành <b>lớp cao</b>. หมา đọc “mảa” chứ không phải “hama”. Tương tự, อ dẫn ย trong đúng 4 từ: <b>อย่า อยู่ อย่าง อยาก</b>.',
-    'Hai phụ âm đầu không ghép được thì chèn “a” ngắn: ตลาด “tà-làat”, ขนม “khà-nổm”. Riêng ทร trong nhiều từ đọc là “s”: ทราย “saai”, và ร trong จริง thì câm: “ching”.'],
+    'Hai phụ âm đầu không ghép được thì chèn “a” ngắn: ตลาด “tà-làat”, ขนม “khà-nổm”. Tiếng “a” này đọc nhẹ. Nói nhanh thì nghe gần như thanh ngang.',
+    'Vì sao ขนม lên giọng dù น là chữ lớp thấp? Vì khi chữ đầu thuộc <b>lớp cao hoặc trung</b>, còn chữ sau là <b>ง น ม ย ร ล ว</b>, tiếng sau thường <b>mượn lớp của chữ đầu</b>: ขนม theo ข lớp cao nên “nổm”, ตลาด theo ต lớp trung nên “làat”.',
+    'Riêng ทร trong nhiều từ đọc là “s”: ทราย “saai”, và ร trong จริง thì câm: “ching”. Tên Bangkok hay viết กรุงเทพฯ: dấu <b>ฯ</b> báo rằng tên đã viết gọn, khi đọc thì bỏ qua.'],
   items: `
 กรุงเทพ|krung-thệêp|Bangkok|cityscape
 เพลง|phlêêng|bài hát|musical-notes
@@ -1103,6 +1117,7 @@ L(7, 'chu', 'Phụ âm kép và ห dẫn', 'คำควบกล้ำแล�
   qs: `
 Trong từ หมา, chữ ห có tác dụng gì?|Câm, đổi từ sang lớp cao|Đọc là “h”|Làm từ dài ra|Đọc là “ha”#ห dẫn khiến ม đọc theo luật lớp cao, nên là “mảa”.
 ทราย đọc là gì?|saai|thraai|tà-raai|naai#Trong nhiều từ, ทร đọc là s.
+Vì sao ขนม đọc “khà-nổm”, tiếng sau lên giọng?|น mượn lớp cao của ข|น là chữ lớp cao|Có dấu thanh ẩn|Vì từ này mượn tiếng Anh#Chữ đầu lớp cao hoặc trung thường cho chữ vang đứng sau mượn lớp.
 Có mấy từ dùng อ dẫn ย?|4|2|10|20#อย่า, อยู่, อย่าง, อยาก.`,
   tip: 'Câu nhớ 4 từ อ dẫn: “อย่าอยู่อย่างอยาก”, nghĩa là “Đừng sống kiểu ham muốn”.'});
 
@@ -1164,7 +1179,8 @@ L(8, 'tu', 'Cảm xúc', 'ความรู้สึก', 'Vui, buồn, mệt, 
 L(8, 'cau', 'Muốn, phải, được, nên', 'อยาก ต้อง ได้ ควร', 'Nói mong muốn, khả năng và lời khuyên', {
   intro: [
     'Các từ này đứng <b>trước động từ</b>: อยาก muốn, ต้อง phải, ควร nên, อย่า đừng, ห้าม cấm.',
-    'Riêng <b>ได้</b> (có thể) đứng <b>cuối</b>: ฉันพูดภาษาไทยได้ = tôi nói được tiếng Thái. Phủ định: พูดไม่ได้ = không nói được.'],
+    'Riêng <b>ได้</b> (có thể) đứng <b>cuối</b>: ฉันพูดภาษาไทยได้ = tôi nói được tiếng Thái. Phủ định: พูดไม่ได้ = không nói được.',
+    '<b>หรือเปล่า</b> và <b>หรือยัง</b> khi nói thì หรือ đọc ngắn, thanh cao: “rứ-plàao”, “rứ-yang”. Phiên âm của trang ghi theo cách đọc rõ từng chữ.'],
   items: `
 อยาก|yàak|muốn|star-struck
 ต้องการ|tọng-kaan|cần, muốn có|
