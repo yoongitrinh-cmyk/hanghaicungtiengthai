@@ -1,4 +1,4 @@
-/* Giáo trình: 8 tuần, 40 bài.
+/* Giáo trình: 10 tuần, 50 bài.
    Từ vựng:  chữ Thái | phiên âm | nghĩa | hình   (hình: tên tranh, "c:#mã màu", hoặc "t:chữ")
    Câu:      các/từ/tách/bằng/gạch chéo | phiên âm | nghĩa   (~ ngăn cách thứ tự từ khác cũng đúng)
    Hội thoại: vai | câu Thái | phiên âm | nghĩa
@@ -91,6 +91,8 @@ const WEEKS = [
   {n: 6, name: 'Rừng Khao Yai', sub: 'Ngày giờ, động từ, câu hỏi', art: 'monkey', col: '#DDEFC3', deep: '#A9CF78'},
   {n: 7, name: 'Té nước Songkran', sub: 'Đi lại, hỏi đường, thời tiết', art: 'water-pistol', col: '#C5EDF0', deep: '#7CC8CF'},
   {n: 8, name: 'Hoa đăng Loy Krathong', sub: 'Cơ thể, cảm xúc, đọc đoạn văn', art: 'lotus', col: '#E6D9F7', deep: '#B99FE0'},
+  {n: 9, name: 'Ở nhà dân Sukhothai', sub: 'Nghề nghiệp, ngày tháng, nhà ở', art: 'house-with-garden', col: '#F8D8EE', deep: '#DE9CCB'},
+  {n: 10, name: 'Dạo phố Siam', sub: 'Quần áo, sở thích, nhờ giúp, rủ rê', art: 'shopping-bags', col: '#D6DDF9', deep: '#98A8E6'},
 ];
 
 /* k: chu (chữ viết) | tu (từ vựng) | cau (giao tiếp, ngữ pháp) */
@@ -1262,5 +1264,435 @@ Trong đoạn văn, My đặc biệt thích món gì?|ส้มตำ และ 
 My sẽ đi Thái với ai?|Bạn (เพื่อน)|Gia đình (ครอบครัว)|Một mình|Mẹ (แม่)#Câu 4: กับเพื่อน.
 Khoảng trắng trong câu tiếng Thái dùng để làm gì?|Ngắt ý, như dấu phẩy|Tách từng từ|Tách từng chữ|Không có ý nghĩa gì#Chữ Thái viết liền, chỉ cách khi ngắt ý.`,
   tip: 'Bạn vừa đọc được cả một đoạn văn tiếng Thái! Bắt đầu từ con số 0 đấy. เก่งมาก (kềng mạak), giỏi lắm!'});
+
+/* ───────── TUẦN 9: phần mở rộng, theo chủ đề của giáo trình Chulalongkorn và Thammasat ───────── */
+L(9, 'tu', 'Nghề nghiệp và nơi làm', 'อาชีพและที่ทำงาน', 'Hỏi và nói mình làm nghề gì, làm ở đâu', {
+  intro: [
+    'Hỏi nghề: <b>คุณทำงานอะไร</b> = bạn làm nghề gì? Trả lời: <b>เป็น + nghề</b>. ผมเป็นวิศวกร = tôi là kỹ sư. Giống tiếng Việt, không cần thêm “một”.',
+    'Hỏi chỗ làm: <b>คุณทำงานที่ไหน</b>. Trả lời: <b>ทำงานที่ + nơi</b>. ทำงานที่โรงพยาบาล = làm ở bệnh viện.',
+    'Mẹo đoán nghĩa: <b>นัก</b> là người chuyên làm việc gì (นักเรียน học sinh, นักร้อง ca sĩ). <b>พ่อ</b> và <b>แม่</b> đứng đầu tên nghề cho biết nam hay nữ: พ่อค้า, แม่ค้า đều là người bán hàng.'],
+  items: `
+อาชีพ|aa-chhịip|nghề nghiệp|briefcase
+พยาบาล|phá-yaa-baan|y tá|health-worker
+วิศวกร|wít-sà-wá-koon|kỹ sư|construction-worker
+ทหาร|thá-hảan|bộ đội, lính|military-helmet
+นักธุรกิจ|nák-thú-rá-kìt|doanh nhân|office-worker
+พนักงาน|phá-nák-ngaan|nhân viên|identification-card
+พ่อค้า|phọo-kháa|người bán hàng (nam)|
+แม่ค้า|mẹe-kháa|người bán hàng (nữ)|
+แม่บ้าน|mẹe-bạan|người nội trợ, cô dọn nhà|broom
+พ่อครัว|phọo-khrua|đầu bếp (nam)|cook
+ชาวนา|chhaao-naa|nông dân trồng lúa|farmer
+คนขับรถ|khôn-khàp-rốt|tài xế|oncoming-taxi
+นักร้อง|nák-róong|ca sĩ|singer
+บริษัท|boo-rí-sàt|công ty|office-building
+มหาวิทยาลัย|má-hảa-wít-thá-yaa-lay|trường đại học|graduation-cap
+ที่ทำงาน|thịi-tham-ngaan|chỗ làm|`,
+  sents: `
+คุณ/ทำงาน/อะไร/คะ|khun tham-ngaan à-ray khá|Bạn làm nghề gì ạ? (nữ nói)
+พี่สาว/ของ/ฉัน/เป็น/พยาบาล|phịi-sảao khỏong chhản pên phá-yaa-baan|Chị gái tôi là y tá.
+ผม/ทำงาน/ที่/บริษัท/ญี่ปุ่น|phổm tham-ngaan thịi boo-rí-sàt yịi-pùn|Tôi làm ở một công ty Nhật. (nam nói)
+น้องชาย/อยาก/เป็น/นักร้อง|nóong-chhaai yàak pên nák-róong|Em trai muốn làm ca sĩ.`,
+  dialog: `
+A|คุณทำงานอะไรครับ|khun tham-ngaan à-ray khráp|Bạn làm nghề gì?
+B|ฉันเป็นพยาบาลค่ะ แล้วคุณล่ะคะ|chhản pên phá-yaa-baan khạ, léeo khun lạ khá|Mình là y tá. Còn bạn?
+A|ผมเป็นวิศวกรครับ|phổm pên wít-sà-wá-koon khráp|Mình là kỹ sư.
+B|ทำงานที่ไหนคะ|tham-ngaan thịi-nảy khá|Bạn làm ở đâu?
+A|ทำงานที่บริษัทญี่ปุ่นครับ|tham-ngaan thịi boo-rí-sàt yịi-pùn khráp|Mình làm ở một công ty Nhật.`,
+  qs: `
+Hỏi “bạn làm nghề gì?” là câu nào?|คุณทำงานอะไร|คุณชื่ออะไร|คุณทำงานที่ไหน|คุณอยู่ที่ไหน#ทำงานอะไร hỏi nghề, ทำงานที่ไหน hỏi chỗ làm.
+พ่อค้า khác แม่ค้า ở điểm nào?|Người bán là nam hay nữ|Bán sỉ hay bán lẻ|Bán đồ ăn hay quần áo|Già hay trẻ#พ่อ là cha, แม่ là mẹ, đứng đầu tên nghề để chỉ nam hoặc nữ.
+Chữ นัก trong นักเรียน, นักร้อง, นักธุรกิจ cho biết điều gì?|Người chuyên làm việc đó|Nơi làm việc|Người lớn tuổi|Việc đã làm xong#นักเรียน người học, นักร้อง người hát.`,
+  tip: 'Muốn gọi lịch sự, đặt <b>คุณ</b> trước tên nghề: คุณหมอ (bác sĩ ơi), คุณครู (thầy cô ơi). Với tài xế hay người bán hàng, gọi <b>พี่</b> là thân thiện nhất.'});
+
+L(9, 'cau', 'Hỏi tuổi, xin số điện thoại', 'อายุและเบอร์โทร', 'Nói tuổi, đọc và nghe số điện thoại', {
+  intro: [
+    'Hỏi tuổi: <b>คุณอายุเท่าไหร่</b>. Trả lời: <b>อายุ + số + ปี</b>. ฉันอายุยี่สิบปี = tôi 20 tuổi. Với trẻ nhỏ thì dùng <b>ขวบ</b> thay cho ปี: สามขวบ = 3 tuổi.',
+    'Số hàng chục: từ 30 trở đi chỉ cần <b>số + สิบ</b>: สี่สิบ 40, ห้าสิบ 50. Số 1 ở cuối đọc là <b>เอ็ด</b>: สี่สิบเอ็ด = 41.',
+    'Số điện thoại đọc <b>từng số một</b>: 081 là ศูนย์ แปด หนึ่ง. Khi đọc qua điện thoại, số 2 hay được nói là <b>โท</b> (thôô) để khỏi nghe nhầm với สาม.',
+    'Hỏi số: <b>เบอร์โทรของคุณเบอร์อะไร</b>. Xin số: <b>ขอเบอร์โทรหน่อยได้ไหม</b>.'],
+  items: `
+เบอร์โทร|bơơ-thôô|số điện thoại|telephone-receiver
+มือถือ|mưư-thửư|điện thoại di động|mobile-phone
+ตัวเลข|tua-lệêk|con số|input-numbers
+มี|mii|có|
+ไลน์|laai|LINE (ứng dụng nhắn tin)|speech-balloon
+ขวบ|khùap|tuổi (dùng cho trẻ em)|
+เด็ก|đềk|trẻ em|child
+วัยรุ่น|way-rụn|thanh thiếu niên|
+ผู้ใหญ่|phụu-yày|người lớn|
+พี่|phịi|anh, chị (người lớn tuổi hơn)|
+สี่สิบ|sìi-sìp|40|t:๔๐
+ห้าสิบ|hạa-sìp|50|t:๕๐
+หกสิบ|hồk-sìp|60|t:๖๐
+เจ็ดสิบ|chềt-sìp|70|t:๗๐
+แปดสิบ|pèet-sìp|80|t:๘๐
+เก้าสิบ|kạao-sìp|90|t:๙๐`,
+  sents: `
+คุณ/อายุ/เท่าไหร่/ครับ|khun aa-yú thạu-rày khráp|Bạn bao nhiêu tuổi ạ? (nam nói)
+ฉัน/อายุ/ยี่สิบ/ปี/ค่ะ|chhản aa-yú yịi-sìp pii khạ|Tôi 20 tuổi ạ. (nữ nói)
+ลูก/ของ/เขา/อายุ/สาม/ขวบ|lụuk khỏong khảu aa-yú sảam khùap|Con của anh ấy 3 tuổi.
+เบอร์โทร/ของ/คุณ/เบอร์/อะไร/ครับ|bơơ-thôô khỏong khun bơơ à-ray khráp|Số điện thoại của bạn là số nào ạ? (nam nói)
+คุณ/มี/ไลน์/ไหม/คะ|khun mii laai mảy khá|Bạn có dùng LINE không ạ? (nữ nói)`,
+  dialog: `
+A|ขอเบอร์โทรหน่อยได้ไหมครับ|khỏo bơơ-thôô nòi đạai mảy khráp|Cho mình xin số điện thoại được không?
+B|ได้ค่ะ ศูนย์แปดเก้า หนึ่งสองสาม สี่ห้าหกเจ็ด|đạai khạ, sủun pèet kạao, nừng sỏong sảam, sìi hạa hồk chềt|Được. 089 123 4567.
+A|คุณมีไลน์ไหมครับ|khun mii laai mảy khráp|Bạn có dùng LINE không?
+B|มีค่ะ ชื่อพลอยค่ะ|mii khạ, chhựư phlooi khạ|Có, tên là Ploy.
+A|ขอบคุณครับ แล้วจะโทรหานะครับ|khòop-khun khráp, léeo chà thôô hảa ná khráp|Cảm ơn bạn. Mình sẽ gọi cho bạn nhé.`,
+  qs: `
+Từ nào chỉ dùng để nói tuổi của trẻ em?|ขวบ|ปี|เบอร์|คน#สามขวบ = 3 tuổi. Người lớn thì dùng ปี.
+ศูนย์ แปด หนึ่ง là số nào?|081|018|810|801#Số điện thoại đọc từng số một.
+Khi đọc số điện thoại, โท là số mấy?|2|3|5|10#Nói โท để số 2 không bị nghe nhầm thành สาม.
+สี่สิบเอ็ด là số mấy?|41|14|40|401#Số 1 đứng cuối đọc là เอ็ด.`,
+  tip: 'Người Thái hỏi tuổi khá tự nhiên, thường chỉ để biết nên gọi bạn là <b>พี่</b> (anh, chị) hay <b>น้อง</b> (em). Số di động ở Thái có 10 chữ số, bắt đầu bằng 06, 08 hoặc 09.'});
+
+L(9, 'tu', 'Mười hai tháng', 'สิบสองเดือน', 'Gọi tên 12 tháng và nhớ tháng nào có bao nhiêu ngày', {
+  intro: [
+    'Tên tháng nào cũng có đuôi, và đuôi cho biết số ngày. Đuôi <b>คม</b> (khôm) là tháng <b>31 ngày</b>. Đuôi <b>ยน</b> (yôn) là tháng <b>30 ngày</b>. Riêng tháng Hai có đuôi <b>พันธ์</b> (phan).',
+    'Khi nói chuyện, người Thái hay bỏ đuôi: มกรา, กุมภา, เมษา. Khi muốn rõ thì thêm <b>เดือน</b> (tháng) ở trước: เดือนเมษายน.',
+    'Đừng học cả 12 tháng một lúc. Học tháng này, tháng sau, tháng sinh của bạn trước, rồi mỗi ngày thêm hai tháng.'],
+  table: `<table class="stack"><thead><tr><th>Tháng</th><th>Tên đầy đủ</th><th>Nói tắt</th><th>Số ngày</th></tr></thead><tbody>
+${[['มกราคม', 'má-kà-raa-khôm', 'มกรา', 31], ['กุมภาพันธ์', 'kum-phaa-phan', 'กุมภา', '28 hoặc 29'], ['มีนาคม', 'mii-naa-khôm', 'มีนา', 31], ['เมษายน', 'mêê-sảa-yôn', 'เมษา', 30], ['พฤษภาคม', 'phrứt-sà-phaa-khôm', 'พฤษภา', 31], ['มิถุนายน', 'mí-thù-naa-yôn', 'มิถุนา', 30], ['กรกฎาคม', 'kà-rá-kà-đaa-khôm', 'กรกฎา', 31], ['สิงหาคม', 'sỉng-hảa-khôm', 'สิงหา', 31], ['กันยายน', 'kan-yaa-yôn', 'กันยา', 30], ['ตุลาคม', 'tù-laa-khôm', 'ตุลา', 31], ['พฤศจิกายน', 'phrứt-sà-chì-kaa-yôn', 'พฤศจิกา', 30], ['ธันวาคม', 'than-waa-khôm', 'ธันวา', 31]].map(([a, b, c, d], i) => `<tr><td>Tháng ${i + 1}</td><td><span lang="th" data-say="${a}">${a}</span> <span class="pa">${b}</span></td><td lang="th">${c}</td><td>${d}</td></tr>`).join('\n')}</tbody></table>`,
+  items: `
+มกราคม|má-kà-raa-khôm|tháng Một|t:๑
+กุมภาพันธ์|kum-phaa-phan|tháng Hai|t:๒
+มีนาคม|mii-naa-khôm|tháng Ba|t:๓
+เมษายน|mêê-sảa-yôn|tháng Tư|t:๔
+พฤษภาคม|phrứt-sà-phaa-khôm|tháng Năm|t:๕
+มิถุนายน|mí-thù-naa-yôn|tháng Sáu|t:๖
+กรกฎาคม|kà-rá-kà-đaa-khôm|tháng Bảy|t:๗
+สิงหาคม|sỉng-hảa-khôm|tháng Tám|t:๘
+กันยายน|kan-yaa-yôn|tháng Chín|t:๙
+ตุลาคม|tù-laa-khôm|tháng Mười|t:๑๐
+พฤศจิกายน|phrứt-sà-chì-kaa-yôn|tháng Mười Một|t:๑๑
+ธันวาคม|than-waa-khôm|tháng Mười Hai|t:๑๒
+เดือนหน้า|đưan-nạa|tháng sau|
+เดือนที่แล้ว|đưan-thịi-léeo|tháng trước|
+ปีใหม่|pii-mày|năm mới|fireworks`,
+  sents: `
+ฉัน/จะ/ไป/เมืองไทย/เดือนหน้า~เดือนหน้า/ฉัน/จะ/ไป/เมืองไทย|chhản chà pay mưang-thay đưan-nạa|Tháng sau tôi sẽ đi Thái Lan.
+สงกรานต์/อยู่/ใน/เดือน/เมษายน|sổng-kraan yùu nay đưan mêê-sảa-yôn|Lễ Songkran nằm trong tháng Tư.
+เดือน/ธันวาคม/อากาศ/เย็น|đưan than-waa-khôm aa-kàat yên|Tháng Mười Hai trời mát.`,
+  dialog: `
+A|คุณชอบเดือนไหนคะ|khun chhọop đưan nảy khá|Bạn thích tháng nào?
+B|ผมชอบเดือนพฤศจิกายนครับ|phổm chhọop đưan phrứt-sà-chì-kaa-yôn khráp|Mình thích tháng Mười Một.
+A|ทำไมคะ|tham-may khá|Vì sao vậy?
+B|เพราะมีลอยกระทงครับ|phró mii looi-krà-thông khráp|Vì có lễ thả hoa đăng.`,
+  qs: `
+Tháng có đuôi คม thì có bao nhiêu ngày?|31|30|28|29#คม 31 ngày, ยน 30 ngày, พันธ์ là tháng Hai.
+Lễ Songkran rơi vào tháng nào?|เมษายน|ธันวาคม|สิงหาคม|ตุลาคม#Songkran là 13 đến 15 tháng Tư.
+Tháng Hai tiếng Thái là gì?|กุมภาพันธ์|มีนาคม|มกราคม|เมษายน#Tháng Hai là tháng duy nhất có đuôi พันธ์.
+Tháng nào chỉ có 30 ngày?|กันยายน|มกราคม|สิงหาคม|ธันวาคม#Nhìn đuôi ยน.`,
+  tip: 'Mốc dễ nhớ ở Thái: <b>เมษายน</b> có Songkran, <b>สิงหาคม</b> có Ngày của Mẹ (12/8), <b>พฤศจิกายน</b> thường có Loy Krathong, <b>ธันวาคม</b> có Ngày của Cha (5/12).'});
+
+L(9, 'cau', 'Ngày tháng năm, sinh nhật', 'วันเดือนปีและวันเกิด', 'Nói ngày tháng, đổi năm Phật lịch, chúc mừng sinh nhật', {
+  intro: [
+    'Thứ tự giống hệt tiếng Việt: <b>วันที่ + số + tháng + năm</b>. วันที่สิบสามเมษายน = ngày 13 tháng 4.',
+    'Đừng lẫn hai câu hỏi: <b>วันนี้วันอะไร</b> hỏi <b>thứ mấy</b>, <b>วันนี้วันที่เท่าไหร่</b> hỏi <b>ngày bao nhiêu</b>.',
+    'Người Thái dùng <b>Phật lịch</b>, viết tắt <b>พ.ศ.</b> Lấy năm dương lịch <b>cộng 543</b>: năm 2027 là พ.ศ. 2570. Năm dương lịch viết tắt là <b>ค.ศ.</b>',
+    'Nói sinh nhật: <b>ฉันเกิดวันที่ห้ามีนาคม</b> = tôi sinh ngày 5 tháng 3.'],
+  table: `<table class="stack"><thead><tr><th>Muốn nói</th><th>Cách nói</th><th>Ví dụ</th></tr></thead><tbody>
+<tr><td>Thứ mấy</td><td><span lang="th">วัน</span> + tên thứ</td><td><span lang="th">วันจันทร์</span> thứ Hai</td></tr>
+<tr><td>Ngày mấy</td><td><span lang="th">วันที่</span> + số</td><td><span lang="th">วันที่สิบสอง</span> ngày 12</td></tr>
+<tr><td>Ngày và tháng</td><td><span lang="th">วันที่</span> + số + tháng</td><td><span lang="th">วันที่สิบสองตุลาคม</span> ngày 12 tháng 10</td></tr>
+<tr><td>Đủ thứ, ngày, tháng</td><td><span lang="th">วัน…ที่</span> + số + tháng</td><td><span lang="th">วันจันทร์ที่สิบสองตุลาคม</span> thứ Hai ngày 12 tháng 10</td></tr>
+<tr><td>Năm</td><td>dương lịch + 543</td><td>2000 → <span lang="th">พ.ศ.</span> 2543<br>2026 → <span lang="th">พ.ศ.</span> 2569</td></tr></tbody></table>`,
+  items: `
+วันที่|wan-thịi|ngày (trong tháng)|spiral-calendar
+เกิด|kờơt|sinh ra|baby
+วันเกิด|wan-kờơt|ngày sinh, sinh nhật|birthday-cake
+เดือนนี้|đưan-níi|tháng này|
+ปีนี้|pii-níi|năm nay|
+ปีที่แล้ว|pii-thịi-léeo|năm ngoái|
+อาทิตย์หน้า|aa-thít-nạa|tuần sau|
+มะรืนนี้|má-rưưn-níi|ngày kia (ngày mốt)|
+พ.ศ.|phoo-sỏo|Phật lịch|
+ค.ศ.|khoo-sỏo|dương lịch|
+ของขวัญ|khỏong-khwản|quà tặng|wrapped-gift
+ฉลอง|chhà-lỏong|ăn mừng|clinking-glasses
+ปาร์ตี้|paa-tịi|bữa tiệc|party-popper
+สุขสันต์วันเกิด|sùk-sản-wan-kờơt|chúc mừng sinh nhật|`,
+  sents: `
+วันนี้/วันที่/เท่าไหร่/ครับ|wan-níi wan-thịi thạu-rày khráp|Hôm nay ngày bao nhiêu ạ? (nam nói)
+วันเกิด/ของ/ฉัน/คือ/วันที่/ห้า/มีนาคม|wan-kờơt khỏong chhản khưư wan-thịi hạa mii-naa-khôm|Sinh nhật của tôi là ngày 5 tháng 3.
+ผม/เกิด/เดือน/สิงหาคม|phổm kờơt đưan sỉng-hảa-khôm|Tôi sinh tháng Tám. (nam nói)
+เขา/เกิด/ที่/เวียดนาม|khảu kờơt thịi wịat-naam|Cô ấy sinh ra ở Việt Nam.`,
+  dialog: `
+A|วันเกิดของคุณวันที่เท่าไหร่คะ|wan-kờơt khỏong khun wan-thịi thạu-rày khá|Sinh nhật bạn ngày mấy?
+B|วันที่สิบสองตุลาคมครับ|wan-thịi sìp-sỏong tù-laa-khôm khráp|Ngày 12 tháng 10.
+A|พรุ่งนี้ใช่ไหมคะ|phrụng-níi chhạy mảy khá|Ngày mai đúng không?
+B|ใช่ครับ ผมจะฉลองกับเพื่อนครับ|chhạy khráp, phổm chà chhà-lỏong kàp phựan khráp|Đúng rồi. Mình sẽ ăn mừng với bạn bè.
+A|สุขสันต์วันเกิดนะคะ|sùk-sản-wan-kờơt ná khá|Chúc mừng sinh nhật nhé!`,
+  qs: `
+พ.ศ. 2570 là năm dương lịch nào?|2027|2113|2024|2037#Lấy năm Phật lịch trừ 543.
+วันนี้วันที่เท่าไหร่ hỏi điều gì?|Ngày bao nhiêu|Thứ mấy|Mấy giờ|Tháng mấy#วันอะไร mới là hỏi thứ mấy.
+Ngày 1 tháng 1 nói thế nào?|วันที่หนึ่งมกราคม|มกราคมวันที่หนึ่ง|หนึ่งวันมกราคม|วันมกราคมที่หนึ่ง#วันที่ + số + tháng.
+Chúc mừng sinh nhật là câu nào?|สุขสันต์วันเกิด|สวัสดีปีใหม่|ขอบคุณมาก|โชคดี#สวัสดีปีใหม่ là chúc mừng năm mới.`,
+  tip: 'Hạn dùng trên hộp sữa ở Thái có khi ghi năm Phật lịch. Thấy “2570” thì đừng hoảng: đó là năm 2027, không phải để được thêm 500 năm!'});
+
+L(9, 'tu', 'Nhà ở, phòng và tầng', 'บ้านและห้อง', 'Nói mình ở đâu, thuê phòng, hỏi trong phòng có gì', {
+  intro: [
+    'Hỏi chỗ ở: <b>คุณพักอยู่ที่ไหน</b>. Trả lời: <b>พักอยู่ที่ + nơi</b>. พัก là ở, nghỉ. Nói gọn thì chỉ cần อยู่.',
+    'Tầng và phòng: danh từ đứng trước số, giống tiếng Việt. <b>ชั้นสาม</b> = tầng 3, <b>ห้องสองศูนย์ห้า</b> = phòng 205, đọc từng số. Đảo lại thành <b>สามชั้น</b> thì nghĩa là “ba tầng”.',
+    'Có đồ gì: <b>มี + đồ + số + loại từ</b>. Máy móc như tivi, máy lạnh, điện thoại đếm bằng <b>เครื่อง</b>: มีแอร์หนึ่งเครื่อง = có một máy lạnh. Phòng đếm bằng <b>ห้อง</b>: ห้องนอนสองห้อง = hai phòng ngủ.',
+    'Hỏi có những gì: thêm <b>บ้าง</b> (bạang) sau อะไร. ในห้องมี<b>อะไรบ้าง</b> = trong phòng có những gì?'],
+  items: `
+พัก|phák|ở, nghỉ|
+ชั้น|chhán|tầng|
+คอนโด|khoon-đôô|căn hộ chung cư|cityscape
+ห้องเช่า|họng-chhạu|phòng trọ, phòng cho thuê|
+ห้องนอน|họng-noon|phòng ngủ|person-in-bed
+ห้องครัว|họng-khrua|phòng bếp|
+ห้องนั่งเล่น|họng-nạng-lện|phòng khách|couch-and-lamp
+ประตู|prà-tuu|cửa ra vào|door
+หน้าต่าง|nạa-tàang|cửa sổ|window
+เตียง|tiang|giường|bed
+แอร์|ee|máy lạnh|snowflake
+ทีวี|thii-wii|tivi|television
+ตู้เย็น|tụu-yên|tủ lạnh|
+ลิฟต์|líp|thang máy|elevator
+กุญแจ|kun-chee|chìa khóa|key
+เครื่อง|khrựang|cái (loại từ cho máy móc)|
+สะอาด|sà-àat|sạch sẽ|soap
+เงียบ|ngịap|yên tĩnh|shushing-face`,
+  sents: `
+คุณ/พัก/อยู่/ที่ไหน/คะ|khun phák yùu thịi-nảy khá|Bạn đang ở đâu ạ? (nữ nói)
+ผม/อยู่/ชั้น/ห้า/ครับ|phổm yùu chhán hạa khráp|Tôi ở tầng 5. (nam nói)
+ห้อง/นี้/มี/แอร์/ไหม/ครับ|họng níi mii ee mảy khráp|Phòng này có máy lạnh không ạ? (nam nói)
+บ้าน/ของ/ฉัน/มี/ห้องนอน/สอง/ห้อง|bạan khỏong chhản mii họng-noon sỏong họng|Nhà tôi có hai phòng ngủ.`,
+  dialog: `
+A|ห้องเช่าอยู่ชั้นไหนครับ|họng-chhạu yùu chhán nảy khráp|Phòng cho thuê ở tầng mấy ạ?
+B|อยู่ชั้นสี่ค่ะ มีลิฟต์ค่ะ|yùu chhán sìi khạ, mii líp khạ|Ở tầng 4, có thang máy ạ.
+A|ในห้องมีอะไรบ้างครับ|nay họng mii à-ray bạang khráp|Trong phòng có những gì ạ?
+B|มีเตียงกับตู้เย็นค่ะ แล้วก็มีแอร์หนึ่งเครื่องค่ะ|mii tiang kàp tụu-yên khạ, léeo kọo mii ee nừng khrựang khạ|Có giường với tủ lạnh ạ, rồi có thêm một máy lạnh ạ.
+A|เดือนละเท่าไหร่ครับ|đưan lá thạu-rày khráp|Mỗi tháng bao nhiêu ạ?
+B|เดือนละหกพันบาทค่ะ|đưan lá hồk phan bàat khạ|Mỗi tháng 6.000 baht ạ.`,
+  qs: `
+Đếm tivi, máy lạnh, điện thoại dùng loại từ nào?|เครื่อง|ตัว|คัน|เล่ม#Máy móc dùng เครื่อง. คัน là cho xe và ô.
+“Tầng 3” là gì?|ชั้นสาม|สามชั้น|ห้องสาม|สามห้อง#ชั้นสาม là tầng 3, สามชั้น là ba tầng.
+ห้องนี้เงียบมาก nghĩa là gì?|Phòng này rất yên tĩnh|Phòng này rất sạch|Phòng này rất rộng|Phòng này rất đắt#เงียบ là yên tĩnh.
+เดือนละหกพันบาท nghĩa là gì?|Mỗi tháng 6.000 baht|6.000 baht cho sáu tháng|Giảm 6.000 baht|Mỗi ngày 6.000 baht#ละ là “mỗi”.`,
+  tip: 'Vào nhà người Thái nhớ cởi giày ngoài cửa. Ngôi miếu nhỏ trên cột trước nhà là <b>ศาลพระภูมิ</b> (sảan-phrá-phuum), nơi thờ thần đất, đừng chạm vào nhé.'});
+
+/* ───────── TUẦN 10 ───────── */
+L(10, 'cau', 'Trên, dưới, trong, ngoài', 'บน ใต้ ใน นอก', 'Chỉ chỗ của đồ vật và tòa nhà', {
+  intro: [
+    'Mẫu câu: <b>đồ vật + อยู่ + vị trí + chỗ</b>. แมวอยู่ใต้โต๊ะ = mèo ở dưới bàn. Thứ tự y hệt tiếng Việt!',
+    'Không nói rõ chỗ nào thì thêm <b>ข้าง</b> (phía): ข้างบน phía trên, ข้างล่าง phía dưới, ข้างใน bên trong, ข้างนอก bên ngoài. แมวอยู่ข้างนอก = mèo ở bên ngoài.',
+    'Có hai cách nói “dưới”: <b>ใต้ + đồ vật</b> là ngay bên dưới vật đó (ใต้โต๊ะ dưới gầm bàn). <b>ข้างล่าง</b> là phía dưới, tầng dưới.',
+    'Ở giữa hai thứ: <b>ระหว่าง A กับ B</b>. ระหว่างธนาคารกับโรงแรม = giữa ngân hàng và khách sạn.'],
+  items: `
+บน|bôn|trên|
+ใต้|tạai|dưới, bên dưới|
+ใน|nay|trong|
+นอก|nọok|ngoài|
+ข้างบน|khạang-bôn|phía trên, tầng trên|
+ข้างล่าง|khạang-lạang|phía dưới, tầng dưới|
+ข้างใน|khạang-nay|bên trong|
+ข้างนอก|khạang-nọok|bên ngoài|
+ข้างๆ|khạang-khạang|bên cạnh|
+ระหว่าง|rá-wàang|ở giữa (hai thứ)|
+ตรงข้าม|trông-khạam|đối diện|
+กล่อง|klòng|cái hộp|package
+ตู้|tụu|cái tủ|file-cabinet
+วาง|waang|đặt, để xuống|
+เห็น|hển|thấy, nhìn thấy|eyes`,
+  sents: `
+แมว/อยู่/ใต้/โต๊ะ|meeo yùu tạai tố|Con mèo ở dưới bàn.
+กุญแจ/อยู่/บน/โต๊ะ|kun-chee yùu bôn tố|Chìa khóa ở trên bàn.
+โทรศัพท์/อยู่/ใน/กระเป๋า|thôô-rá-sàp yùu nay krà-pảu|Điện thoại ở trong túi.
+หมา/นอน/อยู่/ข้างนอก|mảa noon yùu khạang-nọok|Con chó nằm ở bên ngoài.
+ธนาคาร/อยู่/ตรงข้าม/โรงแรม|thá-naa-khaan yùu trông-khạam rôông-reem|Ngân hàng ở đối diện khách sạn.`,
+  dialog: `
+A|เห็นกุญแจของผมไหมครับ|hển kun-chee khỏong phổm mảy khráp|Bạn có thấy chìa khóa của mình không?
+B|อยู่บนโต๊ะหรือเปล่าคะ|yùu bôn tố rửư-plàao khá|Có ở trên bàn không?
+A|ไม่มีครับ ในกระเป๋าก็ไม่มี|mạy mii khráp, nay krà-pảu kọo mạy mii|Không có. Trong túi cũng không có.
+B|นี่ค่ะ อยู่ใต้เก้าอี้|nịi khạ, yùu tạai kạu-ịi|Đây nè, ở dưới ghế.
+A|ขอบคุณมากครับ|khòop-khun mạak khráp|Cảm ơn bạn nhiều.`,
+  qs: `
+กุญแจอยู่ใต้หนังสือ. Chìa khóa ở đâu?|Dưới quyển sách|Trên quyển sách|Trong quyển sách|Cạnh quyển sách#ใต้ là “dưới”.
+Bạn ở tầng 3, bạn mình ở tầng 1. Nói bạn mình ở “tầng dưới” bằng từ nào?|ข้างล่าง|ใต้|ข้างใน|ข้างนอก#ใต้ phải có đồ vật đi sau. Phía dưới, tầng dưới thì dùng ข้างล่าง.
+ระหว่างธนาคารกับโรงแรม nghĩa là gì?|Giữa ngân hàng và khách sạn|Đối diện ngân hàng và khách sạn|Từ ngân hàng tới khách sạn|Trong ngân hàng và khách sạn#ระหว่าง A กับ B: ở giữa A và B.
+Câu nào đúng thứ tự?|แมวอยู่ในกล่อง|แมวในกล่องอยู่|อยู่แมวในกล่อง|ในแมวอยู่กล่อง#Đồ vật + อยู่ + vị trí + chỗ.`,
+  tip: 'Chữ <b>ใต้</b> còn có nghĩa là “phía nam”: <b>ภาคใต้</b> (phạak-tạai) là miền Nam Thái Lan. Tàu điện ngầm là <b>รถไฟใต้ดิน</b> (rốt-fay-tạai-đin), nghĩa đen là “xe lửa dưới đất”.'});
+
+L(10, 'tu', 'Quần áo và cỡ', 'เสื้อผ้าและไซส์', 'Hỏi cỡ, xin thử, nói chật hay rộng', {
+  intro: [
+    'Áo, quần, váy đếm bằng <b>ตัว</b>. Đồ đi theo đôi như giày, tất đếm bằng <b>คู่</b>. Nguyên một bộ đếm bằng <b>ชุด</b>. Vì vậy “cái áo này” là เสื้อ<b>ตัว</b>นี้, “đôi giày này” là รองเท้า<b>คู่</b>นี้.',
+    'Hỏi cỡ: <b>มีไซส์เอ็มไหม</b> = có cỡ M không? Cỡ giày dùng <b>เบอร์</b>: เบอร์สามสิบเจ็ด = cỡ 37. ไซส์ là từ mượn tiếng Anh, người Thái đọc <b>giọng cao</b> (sáy) dù chữ không có dấu.',
+    'Xin thử: <b>ขอลองได้ไหม</b>. Hơi chật, hơi rộng thì thêm <b>ไปหน่อย</b> sau tính từ: คับไปหน่อย hơi chật, หลวมไปหน่อย hơi rộng.'],
+  items: `
+เสื้อผ้า|sựa-phạa|quần áo|
+เสื้อยืด|sựa-yựưt|áo thun|t-shirt
+เสื้อเชิ้ต|sựa-chhớơt|áo sơ mi|necktie
+เสื้อกันหนาว|sựa-kan-nảao|áo ấm|coat
+กระโปรง|krà-prôông|váy|dress
+ถุงเท้า|thủng-tháao|tất, vớ|socks
+รองเท้าแตะ|roong-tháao-tè|dép|thong-sandal
+แว่นตา|wẹn-taa|kính mắt|glasses
+ชุด|chhút|bộ (quần áo)|
+คู่|khụu|đôi|
+ไซส์|sáy|cỡ (quần áo)|
+เบอร์|bơơ|số, cỡ (giày)|running-shoe
+ห้องลอง|họng-loong|phòng thử đồ|
+คับ|kháp|chật|
+หลวม|lủam|rộng, lỏng|
+พอดี|phoo-đii|vừa vặn|ok-hand
+อื่น|ừưn|khác|`,
+  sents: `
+ขอ/ลอง/เสื้อ/ตัว/นี้/ได้ไหม/คะ|khỏo loong sựa tua níi đạai mảy khá|Cho tôi thử cái áo này được không ạ? (nữ nói)
+คุณ/ใส่/ไซส์/อะไร/ครับ|khun sày sáy à-ray khráp|Bạn mặc cỡ gì ạ? (nam nói)
+กางเกง/ตัว/นี้/คับ/ไป/หน่อย|kaang-kêêng tua níi kháp pay nòi|Cái quần này hơi chật.
+มี/สี/อื่น/ไหม/คะ|mii sỉi ừưn mảy khá|Có màu khác không ạ? (nữ nói)
+ฉัน/อยาก/ซื้อ/รองเท้า/หนึ่ง/คู่|chhản yàak sứư roong-tháao nừng khụu|Tôi muốn mua một đôi giày.`,
+  dialog: `
+A|เสื้อตัวนี้มีไซส์เอ็มไหมคะ|sựa tua níi mii sáy em mảy khá|Áo này có cỡ M không ạ?
+B|มีครับ ห้องลองอยู่ข้างในครับ|mii khráp, họng-loong yùu khạang-nay khráp|Có ạ. Phòng thử đồ ở bên trong ạ.
+A|หลวมไปหน่อยค่ะ มีไซส์เล็กกว่านี้ไหมคะ|lủam pay nòi khạ, mii sáy lếk kwàa níi mảy khá|Hơi rộng ạ. Có cỡ nhỏ hơn không?
+B|มีครับ ตัวนี้พอดีแน่นอนครับ|mii khráp, tua níi phoo-đii nẹe-noon khráp|Có ạ. Cái này chắc chắn vừa.
+A|ขอบคุณค่ะ เอาตัวนี้ค่ะ|khòop-khun khạ, au tua níi khạ|Cảm ơn bạn. Mình lấy cái này.`,
+  qs: `
+“Đôi giày này” nói thế nào?|รองเท้าคู่นี้|รองเท้าตัวนี้|รองเท้าใบนี้|รองเท้าคันนี้#Giày đi theo đôi nên dùng คู่.
+คับไปหน่อย nghĩa là gì?|Hơi chật|Hơi rộng|Vừa vặn|Hơi dài#Tính từ + ไปหน่อย: hơi quá một chút.
+Mặc vừa khít thì nói gì?|พอดี|คับ|หลวม|สั้น#พอดี là vừa vặn.
+เบอร์สามสิบแปด ở tiệm giày là gì?|Cỡ 38|Giá 38 baht|Đôi thứ 38|Giảm 38%#Cỡ giày dùng เบอร์.`,
+  tip: 'Vào Hoàng cung hay chùa lớn, bạn cần áo che vai và quần dài hoặc váy dài. Nhiều nơi có cho thuê hoặc mượn đồ ở cổng.'});
+
+L(10, 'tu', 'Sở thích và lúc rảnh', 'งานอดิเรก', 'Kể mình thích làm gì, giỏi gì, bao lâu một lần', {
+  intro: [
+    'Nói sở thích: <b>ชอบ + động từ</b>. ฉันชอบฟังเพลง = tôi thích nghe nhạc. Hỏi: <b>เวลาว่างคุณชอบทำอะไร</b> = lúc rảnh bạn thích làm gì?',
+    'Kĩ năng đã học được thì dùng <b>เป็น</b> sau động từ: ว่ายน้ำ<b>เป็น</b> = biết bơi, ว่ายน้ำ<b>ไม่เป็น</b> = không biết bơi. Khác với <b>ได้</b> (bài 38) là có thể làm, được phép làm.',
+    'Bao lâu một lần: <b>ทุกวัน</b> (mỗi ngày) và <b>บ่อย</b> (thường xuyên) đứng cuối câu, <b>บางครั้ง</b> (thỉnh thoảng) hay đứng đầu câu.',
+    'Từ <b>งานอดิเรก</b> đọc hơi lạ: chữ เรก ở cuối đọc <b>giọng thấp</b> (rềêk), như viết là “เหรก”, chứ không theo quy tắc phụ âm thấp.'],
+  items: `
+งานอดิเรก|ngaan-à-đì-rềêk|sở thích, thú vui|
+เวลาว่าง|wêê-laa-wạang|lúc rảnh|
+ฟังเพลง|fang-phlêêng|nghe nhạc|headphone
+ร้องเพลง|róong-phlêêng|hát|microphone
+ดูหนัง|đuu-nảng|xem phim|popcorn
+อ่านหนังสือ|àan-nảng-sửư|đọc sách|open-book
+วาดรูป|wạat-rụup|vẽ tranh|artist-palette
+ทำอาหาร|tham-aa-hảan|nấu ăn|cooking
+ว่ายน้ำ|wạai-náam|bơi|person-swimming
+เต้น|tện|nhảy, múa|woman-dancing
+เล่นฟุตบอล|lện-fút-boon|đá bóng|soccer-ball
+เล่นเกม|lện-kêêm|chơi game|video-game
+ออกกำลังกาย|òok-kam-lang-kaai|tập thể dục|person-lifting-weights
+ปลูกต้นไม้|plùuk-tộn-máai|trồng cây|potted-plant
+เก่ง|kềng|giỏi|
+บ่อย|bòi|thường xuyên|
+บางครั้ง|baang-khráng|thỉnh thoảng|`,
+  sents: `
+งานอดิเรก/ของ/คุณ/คือ/อะไร/คะ|ngaan-à-đì-rềêk khỏong khun khưư à-ray khá|Sở thích của bạn là gì ạ? (nữ nói)
+เวลาว่าง/ฉัน/ชอบ/ฟังเพลง~ฉัน/ชอบ/ฟังเพลง/เวลาว่าง|wêê-laa-wạang chhản chhọop fang-phlêêng|Lúc rảnh tôi thích nghe nhạc.
+ผม/ว่ายน้ำ/ไม่/เป็น|phổm wạai-náam mạy pên|Tôi không biết bơi. (nam nói)
+พ่อ/ออกกำลังกาย/ทุกวัน~ทุกวัน/พ่อ/ออกกำลังกาย|phọo òok-kam-lang-kaai thúk-wan|Bố tập thể dục mỗi ngày.`,
+  dialog: `
+A|เวลาว่างคุณชอบทำอะไรครับ|wêê-laa-wạang khun chhọop tham à-ray khráp|Lúc rảnh bạn thích làm gì?
+B|ฉันชอบทำอาหารค่ะ แล้วคุณล่ะคะ|chhản chhọop tham-aa-hảan khạ, léeo khun lạ khá|Mình thích nấu ăn. Còn bạn?
+A|ผมชอบร้องเพลง แต่ร้องไม่เก่งครับ|phổm chhọop róong-phlêêng, tèe róong mạy kềng khráp|Mình thích hát nhưng hát không giỏi.
+B|ฉันก็ร้องไม่เก่งค่ะ|chhản kọo róong mạy kềng khạ|Mình cũng hát không giỏi.`,
+  qs: `
+ทำอาหารไม่เป็น nghĩa là gì?|Không biết nấu ăn|Không thích nấu ăn|Không được phép nấu ăn|Chưa nấu xong#Động từ + ไม่เป็น: chưa học được kĩ năng đó.
+Từ nào nghĩa là “thường xuyên”?|บ่อย|บางครั้ง|เดี๋ยว|ก่อน#บางครั้ง là thỉnh thoảng.
+Hỏi “lúc rảnh bạn thích làm gì?” là câu nào?|เวลาว่างคุณชอบทำอะไร|คุณทำงานอะไร|ตอนนี้กี่โมง|คุณว่างเมื่อไหร่#เวลาว่าง là lúc rảnh.`,
+  tip: 'Muốn làm quen thật nhanh, hỏi người Thái về <b>ตะกร้อ</b> (tà-krọo, cầu mây) hoặc <b>มวยไทย</b> (muai-thay, quyền Thái). Khen ai giỏi thì nói <b>เก่งมาก</b>!'});
+
+L(10, 'cau', 'Nhờ giúp và xin phép', 'ขอความช่วยเหลือ', 'Nhờ người khác thật lịch sự, xin phép, từ chối nhẹ nhàng', {
+  intro: [
+    'Nhờ người khác làm giúp: <b>ช่วย + việc + ให้หน่อยได้ไหม</b>. ช่วยเปิดประตูให้หน่อยได้ไหม = mở cửa giúp tôi được không?',
+    'Xin để chính mình làm: <b>ขอ + việc + หน่อยได้ไหม</b>. ขอใช้ห้องน้ำหน่อยได้ไหม = cho tôi dùng nhà vệ sinh được không?',
+    'Mẹo phân biệt: <b>ช่วย</b> thì <b>người kia</b> làm, <b>ขอ</b> thì <b>mình</b> làm.',
+    'Đồng ý: <b>ได้ครับ</b>, <b>ได้ค่ะ</b>. Từ chối nhẹ nhàng: <b>ขอโทษครับ ไม่สะดวกครับ</b> = xin lỗi, tôi không tiện.'],
+  table: `<table class="stack"><thead><tr><th>Mẫu</th><th>Ai làm?</th><th>Ví dụ</th></tr></thead><tbody>
+<tr><td><span lang="th">ช่วย…ให้หน่อยได้ไหม</span></td><td>Người kia làm giúp mình</td><td><span lang="th">ช่วยปิดไฟให้หน่อยได้ไหม</span><br>Tắt đèn giúp mình được không?</td></tr>
+<tr><td><span lang="th">ขอ…หน่อยได้ไหม</span></td><td>Mình làm, xin phép trước</td><td><span lang="th">ขอปิดไฟหน่อยได้ไหม</span><br>Mình tắt đèn được không?</td></tr>
+<tr><td><span lang="th">ขอ</span> + đồ vật + <span lang="th">หน่อย</span></td><td>Xin một thứ</td><td><span lang="th">ขอน้ำหน่อย</span><br>Cho mình xin nước.</td></tr></tbody></table>`,
+  items: `
+ให้|hạy|cho; làm giúp|
+เปิด|pờơt|mở, bật|
+ปิด|pìt|đóng, tắt|
+ถือ|thửư|cầm, xách|
+หยิบ|yìp|lấy (bằng tay)|
+ใช้|chháy|dùng|
+ยืม|yưưm|mượn|
+บอก|bòok|nói cho biết|
+สอน|sỏon|dạy|teacher
+ถาม|thảam|hỏi|person-raising-hand
+รอ|roo|chờ, đợi|hourglass-not-done
+ยืน|yưưn|đứng|person-standing
+เข้า|khạu|vào|
+สะดวก|sà-đùak|thuận tiện|
+ปากกา|pàak-kaa|cây bút|pen
+ไวไฟ|way-fay|wifi|
+รหัส|rá-hàt|mật khẩu, mã số|locked-with-key
+อีกครั้ง|ìik-khráng|thêm một lần nữa|repeat-button`,
+  sents: `
+ช่วย/เปิด/ประตู/ให้/หน่อย/ได้ไหม/ครับ|chhụai pờơt prà-tuu hạy nòi đạai mảy khráp|Mở cửa giúp tôi được không ạ? (nam nói)
+ช่วย/ถ่ายรูป/ให้/หน่อย/ได้ไหม/คะ|chhụai thàai-rụup hạy nòi đạai mảy khá|Chụp ảnh giúp tôi được không ạ? (nữ nói)
+ขอ/ใช้/ห้องน้ำ/หน่อย/ได้ไหม/คะ|khỏo chháy họng-náam nòi đạai mảy khá|Cho tôi dùng nhà vệ sinh được không ạ? (nữ nói)
+ขอ/ถาม/หน่อย/ได้ไหม/ครับ|khỏo thảam nòi đạai mảy khráp|Cho tôi hỏi một chút được không ạ? (nam nói)
+ขอ/ยืม/ปากกา/หน่อย/ค่ะ|khỏo yưưm pàak-kaa nòi khạ|Cho tôi mượn cây bút ạ. (nữ nói)`,
+  dialog: `
+A|ขอโทษนะคะ ช่วยถ่ายรูปให้หน่อยได้ไหมคะ|khỏo-thộôt ná khá, chhụai thàai-rụup hạy nòi đạai mảy khá|Xin lỗi, bạn chụp ảnh giúp mình được không?
+B|ได้ครับ ยืนตรงนี้นะครับ|đạai khráp, yưưn trông-níi ná khráp|Được ạ. Bạn đứng chỗ này nhé.
+A|ขออีกครั้งได้ไหมคะ|khỏo ìik-khráng đạai mảy khá|Cho mình thêm một lần nữa được không?
+B|ได้เลยครับ|đạai lơơi khráp|Được chứ ạ.
+A|ขอบคุณมากค่ะ|khòop-khun mạak khạ|Cảm ơn bạn nhiều ạ.`,
+  qs: `
+Bạn muốn tự mình dùng điện thoại của người ta. Câu nào đúng?|ขอใช้โทรศัพท์หน่อยได้ไหม|ช่วยใช้โทรศัพท์ให้หน่อยได้ไหม|ห้ามใช้โทรศัพท์|อย่าใช้โทรศัพท์#Mình làm thì dùng ขอ. ช่วย là nhờ người kia làm.
+ช่วยปิดไฟให้หน่อยได้ไหม nghĩa là gì?|Tắt đèn giúp tôi được không?|Bật đèn giúp tôi được không?|Tôi tắt đèn được không?|Đừng tắt đèn nhé#ช่วย: người kia làm giúp. ปิด là tắt.
+ขอโทษค่ะ ไม่สะดวกค่ะ dùng khi nào?|Từ chối nhẹ nhàng|Đồng ý ngay|Cảm ơn|Chào tạm biệt#ไม่สะดวก là không tiện.
+Muốn hỏi mật khẩu wifi, câu nào hợp nhất?|ขอรหัสไวไฟหน่อยได้ไหม|ขอเบอร์โทรหน่อยได้ไหม|ขอเมนูหน่อย|ขอโทษครับ#รหัส là mật khẩu.`,
+  tip: 'Chữ <b>หน่อย</b> (một chút) làm câu nhờ mềm hẳn đi. Bỏ หน่อย và ได้ไหม thì ช่วยเปิดประตู nghe như ra lệnh.'});
+
+L(10, 'cau', 'Rủ nhau đi chơi', 'ไปไหนกันดี', 'Rủ bạn, hỏi ý kiến, trả lời “gì cũng được”', {
+  intro: [
+    'Hỏi ý kiến: đặt <b>ดี</b> sau từ để hỏi. กินอะไร<b>ดี</b> = ăn gì bây giờ nhỉ? ไปไหน<b>ดี</b> = đi đâu bây giờ nhỉ?',
+    'Dễ tính thì trả lời: từ để hỏi + <b>ก็ได้</b>. อะไร<b>ก็ได้</b> = gì cũng được, ที่ไหน<b>ก็ได้</b> = đâu cũng được.',
+    'Rủ rê: câu + <b>กันไหม</b> (cùng làm không?) hoặc <b>กันเถอะ</b> (làm thôi nào!). ไปดูหนังกันไหม = đi xem phim không? ไปกันเถอะ = đi thôi!',
+    'Chốt lại: … <b>ดีไหม</b> = … được không? Đồng ý thì đáp <b>ดีครับ</b>, <b>ดีค่ะ</b>.'],
+  table: `<table class="stack"><thead><tr><th>Từ để hỏi</th><th>Hỏi ý kiến: + <span lang="th">ดี</span></th><th>Dễ tính: + <span lang="th">ก็ได้</span></th></tr></thead><tbody>
+<tr><td><span lang="th">อะไร</span> gì</td><td><span lang="th">กินอะไรดี</span> ăn gì nhỉ?</td><td><span lang="th">อะไรก็ได้</span> gì cũng được</td></tr>
+<tr><td><span lang="th">ที่ไหน</span> ở đâu</td><td><span lang="th">เจอกันที่ไหนดี</span> gặp ở đâu nhỉ?</td><td><span lang="th">ที่ไหนก็ได้</span> đâu cũng được</td></tr>
+<tr><td><span lang="th">กี่โมง</span> mấy giờ</td><td><span lang="th">ไปกี่โมงดี</span> mấy giờ đi nhỉ?</td><td><span lang="th">กี่โมงก็ได้</span> mấy giờ cũng được</td></tr>
+<tr><td><span lang="th">เมื่อไหร่</span> khi nào</td><td><span lang="th">เริ่มเมื่อไหร่ดี</span> khi nào bắt đầu nhỉ?</td><td><span lang="th">เมื่อไหร่ก็ได้</span> lúc nào cũng được</td></tr></tbody></table>`,
+  items: `
+ชวน|chhuan|rủ, mời|
+กันไหม|kan-mảy|… cùng không? (rủ)|
+กันเถอะ|kan-thờ|… thôi nào! (rủ)|
+อะไรก็ได้|à-ray-kọo-đạai|gì cũng được|
+ที่ไหนก็ได้|thịi-nảy-kọo-đạai|đâu cũng được|
+เมื่อไหร่ก็ได้|mựa-rày-kọo-đạai|lúc nào cũng được|
+ว่าง|wạang|rảnh|
+ไม่ว่าง|mạy-wạang|bận, không rảnh|
+ยุ่ง|yụng|bận rộn|
+นัด|nát|hẹn, cuộc hẹn|
+เจอกัน|chơơ-kan|gặp nhau|handshake
+พร้อม|phróom|sẵn sàng|
+เห็นด้วย|hển-đụai|đồng ý (với ý kiến)|thumbs-up
+ห้าง|hạang|trung tâm thương mại|department-store
+คาเฟ่|khaa-fệê|quán cà phê kiểu mới|hot-beverage
+สวนสาธารณะ|sủan-sảa-thaa-rá-ná|công viên|national-park`,
+  sents: `
+เย็น/นี้/กิน/อะไร/ดี/คะ|yên níi kin à-ray đii khá|Chiều nay ăn gì bây giờ nhỉ? (nữ nói)
+ไป/ดูหนัง/กันไหม/ครับ|pay đuu-nảng kan-mảy khráp|Đi xem phim không bạn? (nam nói)
+วันเสาร์/นี้/คุณ/ว่าง/ไหม/คะ|wan-sảu níi khun wạang mảy khá|Thứ Bảy này bạn rảnh không ạ? (nữ nói)
+เจอกัน/ที่/ห้าง/ดี/ไหม/ครับ|chơơ-kan thịi hạang đii mảy khráp|Gặp nhau ở trung tâm thương mại được không? (nam nói)`,
+  dialog: `
+A|วันเสาร์นี้ว่างไหมครับ|wan-sảu níi wạang mảy khráp|Thứ Bảy này bạn rảnh không?
+B|ว่างค่ะ ทำไมคะ|wạang khạ, tham-may khá|Mình rảnh. Sao vậy?
+A|ไปเที่ยวกันไหมครับ|pay thịao kan-mảy khráp|Đi chơi với mình không?
+B|ไปค่ะ ไปที่ไหนดีคะ|pay khạ, pay thịi-nảy đii khá|Đi chứ. Đi đâu bây giờ nhỉ?
+A|ที่ไหนก็ได้ครับ|thịi-nảy-kọo-đạai khráp|Đâu cũng được.
+B|ไปสวนสาธารณะกันเถอะค่ะ|pay sủan-sảa-thaa-rá-ná kan-thờ khạ|Mình đi công viên đi!
+A|ดีครับ เจอกันสิบโมงนะครับ|đii khráp, chơơ-kan sìp môông ná khráp|Hay đó. Gặp nhau lúc 10 giờ nhé.`,
+  qs: `
+Bạn hỏi ăn gì, mình ăn gì cũng được. Trả lời sao?|อะไรก็ได้|อะไรดี|ไม่เอา|ใครก็ได้#Từ để hỏi + ก็ได้: … cũng được.
+ไปไหนดี nghĩa là gì?|Đi đâu bây giờ nhỉ?|Đi đâu cũng được|Chỗ nào đẹp nhất?|Đừng đi đâu cả#Từ để hỏi + ดี: hỏi ý kiến.
+ไปกันเถอะ dùng để làm gì?|Rủ đi thôi nào|Hỏi đường|Từ chối|Chào tạm biệt#กันเถอะ là lời rủ cùng làm ngay.
+Bạn bận, không đi được. Nói gì?|ขอโทษค่ะ ไม่ว่างค่ะ|ว่างค่ะ|เห็นด้วยค่ะ|พร้อมค่ะ#ไม่ว่าง là không rảnh.`,
+  tip: 'Bạn đã đi hết 50 bài! Giờ thử nói 5 câu về mình: tên, tuổi, nghề, chỗ ở, sở thích. Nói trôi chảy được rồi thì tìm một người Thái mà nói chuyện. <b>เก่งมาก</b>!'});
 
 if (typeof module !== 'undefined') module.exports = {LETTERS, VOWELS, WEEKS, LESSONS};

@@ -58,6 +58,15 @@ const MORE = rows(`
 ทางเข้า|thaang-khạu|lối vào
 เม็ด|mết|viên (thuốc)
 เช้า|chháao|buổi sáng
+นั้น|nán|đó, kia
+เริ่ม|rợơm|bắt đầu
+แค่|khẹe|chỉ
+ทาง|thaang|phía, đường
+กรุณา|kà-rú-naa|vui lòng, xin
+ทุกคน|thúk-khôn|mọi người
+เกิน|kơơn|quá, vượt
+เปลี่ยน|plìan|đổi, thay
+ใจดี|chay-đii|tốt bụng
 `).map(r => ({th: r[0], pa: r[1], vi: r[2]}));
 
 /* ───────── TẬP TAI: phân biệt các âm người Việt hay nghe nhầm. Từ nào cũng phải có âm mẫu đã kiểm ─────────
@@ -292,6 +301,61 @@ Khi nào Mai đi Thái?|Sang năm|Tháng sau|Tuần sau|Ngày mai#ปีหน�
 Mai đi với ai?|Gia đình|Bạn bè|Một mình|Người yêu#ไปกับครอบครัว.
 Vì sao Mai muốn đi Chiang Mai?|Xem lễ thả hoa đăng|Tắm biển|Ăn sầu riêng|Mua quần áo#เพราะอยากดูลอยกระทง.
 Mai nói tiếng Thái thế nào?|Nói được chút xíu|Nói rất giỏi|Không nói được|Chỉ biết đọc#พูดได้นิดหน่อย.`),
+  N(9, 'Đăng ký lớp tiếng Thái', 'memo', 'Nam đến trung tâm đăng ký học. Nghe kĩ các con số.', {A: ['Nhân viên', 'f'], B: ['Nam', 'm']}, `
+A|คุณ/ชื่อ/อะไร/คะ|Anh tên gì ạ?
+B|ผม/ชื่อ/นัม/ครับ/_/เป็น/คน/เวียดนาม|Tôi tên Nam, người Việt Nam.
+A|อายุ/เท่าไหร่/คะ|Anh bao nhiêu tuổi ạ?
+B|ยี่สิบ/ห้า/ปี/ครับ|25 tuổi ạ.
+A|ทำงาน/อะไร/คะ|Anh làm nghề gì ạ?
+B|เป็น/วิศวกร/ครับ|Tôi là kỹ sư ạ.
+A|ขอ/เบอร์โทร/ด้วย{luôn, nữa}/ค่ะ|Cho em xin số điện thoại luôn ạ.
+B|ศูนย์/แปด/เก้า/_/สอง/สี่/หก/_/หนึ่ง/สาม/ห้า/เจ็ด/ครับ|089 246 1357 ạ.
+A|เริ่ม/เรียน/วันที่/หนึ่ง/มิถุนายน/นะ/คะ|Ngày 1 tháng 6 bắt đầu học nhé anh.`, `
+Nam bao nhiêu tuổi?|25|15|35|20#ยี่สิบห้า là 25.
+Nam làm nghề gì?|Kỹ sư|Bác sĩ|Giáo viên|Tài xế#เป็นวิศวกรครับ.
+Ba số đầu của số điện thoại là gì?|089|081|098|086#ศูนย์ แปด เก้า.
+Ngày nào bắt đầu học?|Ngày 1 tháng 6|Ngày 1 tháng 5|Ngày 6 tháng 1|Ngày 2 tháng 6#วันที่หนึ่งมิถุนายน.`),
+  N(9, 'Sinh nhật của Ploy', 'birthday-cake', 'Ton và Mai bàn chuyện quà sinh nhật.', {A: ['Ton', 'm'], B: ['Mai', 'f']}, `
+A|เดือนนี้/มี/วันเกิด/ของ/พลอย/ใช่ไหม/ครับ|Tháng này có sinh nhật Ploy đúng không?
+B|ใช่/ค่ะ/_/วันที่/สิบ/แปด|Đúng rồi, ngày 18.
+A|วัน/อะไร/ครับ|Thứ mấy vậy?
+B|วันเสาร์/ค่ะ/_/เรา/จะ/ฉลอง/ที่/บ้าน/พลอย|Thứ Bảy. Bọn mình sẽ ăn mừng ở nhà Ploy.
+A|พลอย/อายุ/เท่าไหร่/ครับ|Ploy bao nhiêu tuổi?
+B|ยี่สิบ/สาม/ปี/ค่ะ|23 tuổi.
+A|ผม/ยัง/ไม่/มี/ของขวัญ/ครับ|Mình chưa có quà.
+B|พลอย/ชอบ/อ่านหนังสือ/ค่ะ|Ploy thích đọc sách.
+A|ผม/จะ/ซื้อ/หนังสือ/ครับ|Vậy mình sẽ mua sách.`, `
+Sinh nhật Ploy là ngày mấy?|Ngày 18|Ngày 8|Ngày 28|Ngày 13#วันที่สิบแปด.
+Hôm đó là thứ mấy?|Thứ Bảy|Thứ Sáu|Chủ nhật|Thứ Năm#วันเสาร์ค่ะ.
+Ploy bao nhiêu tuổi?|23|13|22|33#ยี่สิบสามปี.
+Ton sẽ mua quà gì?|Sách|Bánh kem|Hoa|Áo#Vì Ploy thích đọc sách.`),
+  N(10, 'Mua đôi giày mới', 'running-shoe', 'Mai thử giày ở trung tâm thương mại.', {A: ['Mai', 'f'], B: ['Người bán', 'm']}, `
+A|ขอ/ดู/รองเท้า/คู่/นั้น/หน่อย/ได้ไหม/คะ|Cho mình xem đôi giày kia được không ạ?
+B|ได้/ครับ/_/ใส่/เบอร์/อะไร/ครับ|Được ạ. Bạn đi cỡ mấy?
+A|เบอร์/สามสิบ/เจ็ด/ค่ะ|Cỡ 37 ạ.
+B|นี่/ครับ/_/ลอง/ได้/เลย{luôn, ngay}/ครับ|Đây ạ. Bạn thử đi.
+A|คับ/ไป/หน่อย/ค่ะ/_/มี/เบอร์/สามสิบ/แปด/ไหม/คะ|Hơi chật ạ. Có cỡ 38 không?
+B|มี/ครับ/_/แต่/มี/แค่/สีดำ|Có ạ, nhưng chỉ có màu đen.
+A|พอดี/ค่ะ/_/เท่าไหร่/คะ|Vừa rồi ạ. Bao nhiêu tiền?
+B|สี่/ร้อย/ห้าสิบ/บาท/ครับ|450 baht ạ.
+A|เอา/คู่/นี้/ค่ะ|Mình lấy đôi này.`, `
+Lúc đầu Mai hỏi cỡ mấy?|37|38|27|47#เบอร์สามสิบเจ็ด.
+Đôi đầu tiên thế nào?|Hơi chật|Hơi rộng|Vừa vặn|Quá đắt#คับไปหน่อย.
+Đôi Mai mua màu gì?|Đen|Trắng|Đỏ|Nâu#มีแค่สีดำ: chỉ có màu đen.
+Đôi giày giá bao nhiêu?|450 baht|540 baht|415 baht|350 baht#สี่ร้อยห้าสิบบาท.`),
+  N(10, 'Cuối tuần đi đâu?', 'national-park', 'Ton rủ Ploy đi chơi Chủ nhật.', {A: ['Ton', 'm'], B: ['Ploy', 'f']}, `
+A|วันอาทิตย์/นี้/ว่าง/ไหม/ครับ|Chủ nhật này bạn rảnh không?
+B|ตอนเช้า/ไม่ว่าง/ค่ะ/_/ตอนเย็น/ว่าง|Buổi sáng mình bận, chiều tối thì rảnh.
+A|ไป/ว่ายน้ำ/กันไหม/ครับ|Đi bơi không?
+B|ฉัน/ว่ายน้ำ/ไม่/เป็น{biết làm}/ค่ะ|Mình không biết bơi.
+A|ไป/ดูหนัง/ดี/ไหม/ครับ|Đi xem phim được không?
+B|ดี/ค่ะ/_/เจอกัน/ที่ไหน/ดี/คะ|Hay đó. Gặp nhau ở đâu nhỉ?
+A|หน้า{trước}/ห้าง/_/ห้า/โมง/เย็น/ครับ|Trước trung tâm thương mại, 5 giờ chiều.
+B|โอเค/ค่ะ/_/แล้วเจอกัน/ค่ะ|OK, hẹn gặp bạn.`, `
+Chủ nhật Ploy rảnh lúc nào?|Chiều tối|Buổi sáng|Buổi trưa|Cả ngày#ตอนเช้าไม่ว่าง ตอนเย็นว่าง.
+Vì sao Ploy không đi bơi?|Không biết bơi|Trời mưa|Bị ốm|Sợ lạnh#ฉันว่ายน้ำไม่เป็น.
+Cuối cùng hai người làm gì?|Đi xem phim|Đi bơi|Đi ăn tối|Đi công viên#ไปดูหนังดีไหม. ดีค่ะ.
+Hẹn gặp ở đâu, lúc nào?|Trước trung tâm thương mại, 5 giờ chiều|Trong rạp phim, 5 giờ chiều|Trước trung tâm thương mại, 3 giờ chiều|Trước nhà Ploy, 5 giờ sáng#หน้าห้าง ห้าโมงเย็น.`),
 ].map((x, i) => ({...x, id: i + 1}));
 
 /* ───────── ĐÁNH VẦN: 10 bài ghép chữ thành tiếng ─────────
@@ -595,4 +659,46 @@ Bây giờ Mai ở đâu?|Chiang Mai|Bangkok|Việt Nam|Phuket#ตอนนี�
 Hôm qua Mai làm gì?|Đi thả hoa đăng|Đi leo núi|Đi học|Ở khách sạn#ไปลอยกระทงกับเพื่อน.
 Mai cảm thấy thế nào?|Vui nhưng hơi mệt|Buồn và mệt|Chán|Sợ#สนุกมาก แต่เหนื่อยนิดหน่อย.
 Mai rủ Ploy điều gì?|Sang năm đi chơi cùng|Ngày mai gọi điện|Gửi ảnh cho mình|Học tiếng Thái#ปีหน้ามาเที่ยวกับฉันนะ.`),
+  D(9, 'bien', 'Biển trong chung cư', 'elevator', 'Bạn vừa bước vào một tòa nhà.', `
+|ลิฟต์/อยู่/ทาง/ขวา|Thang máy ở bên phải|1
+|มี/ห้องเช่า/_/เดือน/ละ/สี่/พัน/บาท|Có phòng cho thuê, 4.000 baht mỗi tháng|2
+|กรุณา/ปิด/ประตู|Vui lòng đóng cửa|3
+|คาเฟ่/_/อยู่/ชั้น/หนึ่ง|Quán cà phê ở tầng 1|4`, `
+Muốn thuê phòng thì xem tấm nào?|Tấm 2|Tấm 1|Tấm 3|Tấm 4#มีห้องเช่า: có phòng cho thuê.
+Thang máy ở đâu?|Bên phải|Bên trái|Đối diện|Tầng 1#อยู่ทางขวา.
+Tấm 3 nhắc điều gì?|Đóng cửa|Mở cửa|Cởi giày|Giữ yên lặng#กรุณา là “vui lòng”, ปิด là “đóng”.
+Quán cà phê ở tầng mấy?|Tầng 1|Tầng 2|Tầng 3|Tầng 4#อยู่ชั้นหนึ่ง.`),
+  D(9, 'tn', 'Lời mời sinh nhật', 'wrapped-gift', 'Ploy nhắn vào nhóm bạn.', `
+Ploy|สวัสดี/ค่ะ/ทุกคน|Chào mọi người.
+Ploy|วันเสาร์/นี้/เป็น/วันเกิด/ของ/ฉัน|Thứ Bảy này là sinh nhật mình.
+Ploy|มา/ฉลอง/ที่/บ้าน/ฉัน/นะ/คะ/_/หก/โมง/เย็น|Đến nhà mình ăn mừng nhé, 6 giờ chiều.
+Ton|ไป/ครับ/_/บ้าน/อยู่/ที่ไหน/ครับ|Mình đi! Nhà bạn ở đâu?
+Ploy|คอนโด/ใกล้/สวนสาธารณะ/_/ชั้น/เจ็ด/ค่ะ|Chung cư gần công viên, tầng 7.
+Mai|สุขสันต์วันเกิด/นะ/คะ/_/ฉัน/จะ/เอา/ขนม/ไป/ค่ะ|Chúc mừng sinh nhật nhé! Mình sẽ mang bánh tới.`, `
+Tiệc bắt đầu lúc nào?|Thứ Bảy, 6 giờ chiều|Chủ nhật, 6 giờ chiều|Thứ Bảy, 7 giờ tối|Thứ Bảy, 6 giờ sáng#วันเสาร์นี้ หกโมงเย็น.
+Nhà Ploy ở tầng mấy?|Tầng 7|Tầng 6|Tầng 1|Tầng 9#ชั้นเจ็ด.
+Nhà Ploy gần chỗ nào?|Công viên|Trường học|Chợ|Ga tàu#ใกล้สวนสาธารณะ.
+Mai sẽ mang gì tới?|Bánh|Hoa|Trái cây|Nước uống#ฉันจะเอาขนมไปค่ะ.`),
+  D(10, 'bien', 'Bảng ở tiệm quần áo', 't-shirt', 'Năm tấm bảng trong một cửa tiệm.', `
+|เสื้อยืด/_/สอง/ตัว/สาม/ร้อย/บาท|Áo thun, 2 cái 300 baht|1
+|ห้องลอง/อยู่/ข้างใน|Phòng thử đồ ở bên trong|2
+|ลอง/ได้/ไม่/เกิน/สาม/ตัว|Được thử không quá 3 món|3
+|ซื้อ/แล้ว/เปลี่ยน/ไม่/ได้|Mua rồi không đổi được|4
+|เปิด/ทุกวัน/_/สิบ/โมง/ถึง/สาม/ทุ่ม|Mở cửa mỗi ngày, 10 giờ sáng đến 9 giờ tối|5`, `
+Mua bốn áo thun hết bao nhiêu?|600 baht|300 baht|1.200 baht|900 baht#Hai cái 300 baht, bốn cái 600 baht.
+Mỗi lần được thử nhiều nhất mấy món?|3|2|4|5#ไม่เกินสามตัว: không quá 3 cái.
+Mua về mới thấy chật thì sao?|Không đổi được|Đổi trong 7 ngày|Được trả lại tiền|Đổi sang cỡ khác#ซื้อแล้วเปลี่ยนไม่ได้.
+Tiệm đóng cửa lúc mấy giờ?|9 giờ tối|10 giờ sáng|8 giờ tối|3 giờ chiều#สามทุ่ม là 9 giờ tối.`),
+  D(10, 'thu', 'Nam kể về mình', 'person', 'Bài đọc tổng kết: dùng lại mọi thứ của tuần 9 và 10.', `
+|ผม/ชื่อ/นัม/_/อายุ/ยี่สิบ/ห้า/ปี|Mình tên Nam, 25 tuổi.
+|ผม/เป็น/วิศวกร/_/ทำงาน/ที่/บริษัท/ใน/กรุงเทพ|Mình là kỹ sư, làm ở một công ty tại Bangkok.
+|ผม/พัก/อยู่/ที่/คอนโด/_/ชั้น/เก้า|Mình ở chung cư, tầng 9.
+|เวลาว่าง/ผม/ชอบ/ออกกำลังกาย/และ/ฟังเพลง|Lúc rảnh mình thích tập thể dục và nghe nhạc.
+|บางครั้ง/เพื่อน/ชวน/ไป/ดูหนัง|Thỉnh thoảng bạn bè rủ đi xem phim.
+|ผม/ชอบ/คน/ไทย/มาก/_/เพราะ/ใจดี|Mình rất thích người Thái vì họ tốt bụng.
+|เดือน/ธันวาคม/พ่อ/กับ/แม่/จะ/มา/เที่ยว|Tháng Mười Hai ba mẹ sẽ sang chơi.`, `
+Nam làm việc ở đâu?|Một công ty ở Bangkok|Một công ty ở Chiang Mai|Trường đại học|Bệnh viện#ทำงานที่บริษัทในกรุงเทพ.
+Nam ở tầng mấy?|Tầng 9|Tầng 5|Tầng 6|Tầng 7#ชั้นเก้า.
+Lúc rảnh Nam thích làm gì?|Tập thể dục và nghe nhạc|Nấu ăn và đọc sách|Chơi game|Đá bóng#ชอบออกกำลังกายและฟังเพลง.
+Khi nào ba mẹ Nam sang chơi?|Tháng Mười Hai|Tháng Mười Một|Tháng Mười|Tháng Hai#เดือนธันวาคม.`),
 ].map((x, i) => ({...x, id: i + 1}));
